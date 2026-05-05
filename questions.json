@@ -1,0 +1,4520 @@
+[
+  {
+    "idx": 0,
+    "type": "MCQ",
+    "question": "(OMA) The company has approval from CAAS to operate to the following minima:",
+    "options": [
+      {
+        "id": "68e345564155f25dcbcddd6d",
+        "text": "CAT II = 300m RVR / 100ft DH"
+      },
+      {
+        "id": "68e345564155f25dcbcddd6e",
+        "text": "CAT IIIA = 100m RVR/ 20ft DH (B787)and 25ft DH (A320)"
+      },
+      {
+        "id": "68e345564155f25dcbcddd6f",
+        "text": "CAT IIIB = 100m RVR / 25ft DH (B787)and 20ft DH (A320)"
+      },
+      {
+        "id": "68e345564155f25dcbcddd70",
+        "text": "CAT I only"
+      }
+    ],
+    "correct": [
+      "68e345564155f25dcbcddd6d"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 1,
+    "type": "MCQ",
+    "question": "(OMA) Decision Height (DH):",
+    "options": [
+      {
+        "id": "68e345af4155f25dcbcddda5",
+        "text": "The wheel height above the runway elevation at which a go-around must be initiated"
+      },
+      {
+        "id": "68e345af4155f25dcbcddda6",
+        "text": "The wheel height above the runway elevation at which a go-around must be initiated unless adequate visual reference is established and the aircraft position and approach path accessed as satisfactory to continue the approach and land safely"
+      },
+      {
+        "id": "68e345af4155f25dcbcddda7",
+        "text": "The wheel height above the runway elevation at which a go-around must be initiated unless adequate visual reference is established and the aircraft position and approach path assess as satisfactory to continue the approach and conduct a manual landing"
+      }
+    ],
+    "correct": [
+      "68e345af4155f25dcbcddda6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 2,
+    "type": "MCQ",
+    "question": "(OMA) When the Commander of an aircraft in flight considers that the presence of another aircraft has endangered his aircraft, to the extent that a definite risk of collision has occurred, or when due to the proximity of another aircraft he is obliged to execute an unplanned manoeuvre, he shall report the incident to the authority providing Air Traffic Service as an Airprox / Air miss / ATC / TCAS RA incident.",
+    "options": [
+      {
+        "id": "68e346014155f25dcbcddddc",
+        "text": "True"
+      },
+      {
+        "id": "68e346014155f25dcbcddddd",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e346014155f25dcbcddddc"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 3,
+    "type": "MCQ",
+    "question": "(OMA) With reference to the table A, what is the Maximum FDP for a 2 sector COP commencing at 0559 Local time?",
+    "options": [
+      {
+        "id": "68e346384155f25dcbcdde13",
+        "text": "11 Hours"
+      },
+      {
+        "id": "68e346384155f25dcbcdde14",
+        "text": "10 Hours 15 Min"
+      },
+      {
+        "id": "68e346384155f25dcbcdde15",
+        "text": "12 Hours 15 Min"
+      },
+      {
+        "id": "68e346384155f25dcbcdde16",
+        "text": "13 Hours 15 Min"
+      }
+    ],
+    "correct": [
+      "68e346384155f25dcbcdde14"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 4,
+    "type": "MCQ",
+    "question": "(OMA) Are Precision Approach Radar (PAR) or Surveillance Radar Approach (SRA) approaches permitted?",
+    "options": [
+      {
+        "id": "68e347704155f25dcbcdde4c",
+        "text": "Yes"
+      },
+      {
+        "id": "68e347704155f25dcbcdde4d",
+        "text": "No"
+      },
+      {
+        "id": "68e347704155f25dcbcdde4e",
+        "text": "Only in VMC"
+      }
+    ],
+    "correct": [
+      "68e347704155f25dcbcdde4d"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 5,
+    "type": "MCQ",
+    "question": "(OMA) A flight control system is Fail-Operational, i.e. CAT 3 DUAL or LAND 3 (where appropriate for each aircraft type)?",
+    "options": [
+      {
+        "id": "68e3479d4155f25dcbcdde83",
+        "text": "When the autoland system is not operational and the approach, flare, landing can still be completed manually"
+      },
+      {
+        "id": "68e3479d4155f25dcbcdde84",
+        "text": "When the autoland system is still operational and the approach, flare, landing can no longer be completed"
+      },
+      {
+        "id": "68e3479d4155f25dcbcdde85",
+        "text": "When the autoland system is no longer operational and the approach, flare, landing can no longer be completed automatically"
+      },
+      {
+        "id": "68e3479d4155f25dcbcdde86",
+        "text": "When the autoland system is still operational and the approach, flare, landing can still be completed automatically, but in a degraded mode."
+      }
+    ],
+    "correct": [
+      "68e3479d4155f25dcbcdde86"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 6,
+    "type": "MCQ",
+    "question": "(OMA) With reference to the table, what is the required RVR for a night landing in CAT Il conditions with the runway centerline lights inoperative?",
+    "options": [
+      {
+        "id": "68e348784155f25dcbcddeba",
+        "text": "Not allowed"
+      },
+      {
+        "id": "68e348784155f25dcbcddebb",
+        "text": "RVR 300m"
+      },
+      {
+        "id": "68e348784155f25dcbcddebc",
+        "text": "RVR 550m"
+      },
+      {
+        "id": "68e348784155f25dcbcddebd",
+        "text": "RVR 200m"
+      }
+    ],
+    "correct": [
+      "68e348784155f25dcbcddebc"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 7,
+    "type": "MCQ",
+    "question": "(OMA) Are \"Land and hold short operations\" (LAHSO) permitted?",
+    "options": [
+      {
+        "id": "68e348ce4155f25dcbcddef1",
+        "text": "Yes"
+      },
+      {
+        "id": "68e348ce4155f25dcbcddef2",
+        "text": "No"
+      },
+      {
+        "id": "68e348ce4155f25dcbcddef3",
+        "text": "Only in VMC"
+      }
+    ],
+    "correct": [
+      "68e348ce4155f25dcbcddef2"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 8,
+    "type": "MSQ",
+    "question": "(OMA) Above 80kts and prior to V1, the takeoff should be rejected for:",
+    "options": [
+      {
+        "id": "68e348f54155f25dcbcddf28",
+        "text": "Fire or fire warning"
+      },
+      {
+        "id": "68e348f54155f25dcbcddf29",
+        "text": "Engine failure"
+      },
+      {
+        "id": "68e348f54155f25dcbcddf2a",
+        "text": "Predictive Windshear"
+      },
+      {
+        "id": "68e348f54155f25dcbcddf2b",
+        "text": "Pilot assess the airplane is unsafe or unable to fly"
+      }
+    ],
+    "correct": [
+      "68e348f54155f25dcbcddf28",
+      "68e348f54155f25dcbcddf29",
+      "68e348f54155f25dcbcddf2a",
+      "68e348f54155f25dcbcddf2b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 9,
+    "type": "MCQ",
+    "question": "(OMA) CAT C aircraft initial approach speed range is:",
+    "options": [
+      {
+        "id": "68e349964155f25dcbcddf7d",
+        "text": "115/160 KIAS"
+      },
+      {
+        "id": "68e349964155f25dcbcddf7e",
+        "text": "140/210 KIAS"
+      },
+      {
+        "id": "68e349964155f25dcbcddf7f",
+        "text": "160 240 KIAS"
+      },
+      {
+        "id": "68e349964155f25dcbcddf80",
+        "text": "180 KIAS"
+      }
+    ],
+    "correct": [
+      "68e349964155f25dcbcddf7f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 10,
+    "type": "MCQ",
+    "question": "(OMA) With reference to the table, what is the Maximum FDP for a crew member, who is not acclimated to local time, commencing in a 2 sect or COP at 2158 Local Time?",
+    "options": [
+      {
+        "id": "68e34a6d4155f25dcbcddfb4",
+        "text": "12 hours 15 min"
+      },
+      {
+        "id": "68e34a6d4155f25dcbcddfb5",
+        "text": "13 hours 15 min"
+      },
+      {
+        "id": "68e34a6d4155f25dcbcddfb6",
+        "text": "10 hours 15 min"
+      },
+      {
+        "id": "68e34a6d4155f25dcbcddfb7",
+        "text": "12 hours 00 min"
+      }
+    ],
+    "correct": [
+      "68e34a6d4155f25dcbcddfb7"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 11,
+    "type": "MSQ",
+    "question": "(OMA) Flight Duty Periods may be extended in unforeseen operational circumstances, only at the discretion of the pilot-in-command. Before exercising this discretion, a fatigue risk assessment shall be carried out and the pilot-in-command shall be satisfied that all members of the crew required to operate the aeroplane consider themselves fit to do so. This extension of the FDP may be carried out provided:",
+    "options": [
+      {
+        "id": "68e34b234155f25dcbcddfeb",
+        "text": "The safety of the flight will not be prejudiced"
+      },
+      {
+        "id": "68e34b234155f25dcbcddfec",
+        "text": "The extended FDP shall not exceed, by more than three hours, the maximum FDP permitted, except in an emergency"
+      }
+    ],
+    "correct": [
+      "68e34b234155f25dcbcddfeb",
+      "68e34b234155f25dcbcddfec"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 12,
+    "type": "MSQ",
+    "question": "(OMA) The SEP Manual contains instructions on Cockpit Non-Interruption Periods (CNIP) to guide the Cabin Crew. During these periods, cockpit entry and cabin to cockpit calls should be on a need basis only. The non-interruption periods are:",
+    "options": [
+      {
+        "id": "68e34b7a4155f25dcbcde03d",
+        "text": "For departures: from the time, the aircraft doors are armed until the time when the seat belt sign is first switched off."
+      },
+      {
+        "id": "68e34b7a4155f25dcbcde03e",
+        "text": "For arrivals: from the time, the seat belt sign is switched on for approach until the time when the aircraft is parked."
+      }
+    ],
+    "correct": [
+      "68e34b7a4155f25dcbcde03d",
+      "68e34b7a4155f25dcbcde03e"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 13,
+    "type": "MCQ",
+    "question": "(OMA) ICAO PANS-OPS Holding Speeds",
+    "options": [
+      {
+        "id": "68e34bfb4155f25dcbcde08f",
+        "text": "200kts - 6,000ft, 230kts - 14,000ft, \n265kts above 14,000 ft"
+      },
+      {
+        "id": "68e34bfb4155f25dcbcde090",
+        "text": "230kts - 14,000 ft, \n240kts > 14,000 - 20,000 ft., \n265kts > 20,000 - 34,000ft"
+      },
+      {
+        "id": "68e34bfb4155f25dcbcde091",
+        "text": "230kts - at/below transition level, 265kts above transition level"
+      },
+      {
+        "id": "68e34bfb4155f25dcbcde092",
+        "text": "Green dot at all altitudes"
+      }
+    ],
+    "correct": [
+      "68e34bfb4155f25dcbcde090"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 14,
+    "type": "MCQ",
+    "question": "(OMA) An \"Arrival Fuel Report\" is...",
+    "options": [
+      {
+        "id": "68e34cd04155f25dcbcde0c6",
+        "text": "Required when a flight lands with less than planned Alternate Fuel, a VR is required"
+      },
+      {
+        "id": "68e34cd04155f25dcbcde0c7",
+        "text": "Required when a flight lands with more than planned Alternate Fuel, a VR is not required"
+      },
+      {
+        "id": "68e34cd04155f25dcbcde0c8",
+        "text": "Required when a flight lands with less than planned Alternate Fuel, a VR is not required"
+      },
+      {
+        "id": "68e34cd04155f25dcbcde0c9",
+        "text": "Not Required whenever a flight lands with less than planned Alternate Fuel, a VR is not required"
+      }
+    ],
+    "correct": [
+      "68e34cd04155f25dcbcde0c6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 15,
+    "type": "MCQ",
+    "question": "(OMA) All Company aircraft (except A321 NEO) are equipped with a FDR and CVR that have a recording capacity of",
+    "options": [
+      {
+        "id": "68e34d444155f25dcbcde0fd",
+        "text": "CVR = 25 Hours / FDR = 120min"
+      },
+      {
+        "id": "68e34d444155f25dcbcde0fe",
+        "text": "CVR = 120 min / FDR = 25 Hours"
+      },
+      {
+        "id": "68e34d444155f25dcbcde0ff",
+        "text": "Both 25 Hours"
+      },
+      {
+        "id": "68e34d444155f25dcbcde100",
+        "text": "Both 120 min"
+      }
+    ],
+    "correct": [
+      "68e34d444155f25dcbcde0fe"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 16,
+    "type": "MCQ",
+    "question": "(OMA) Flying EAST SIN Airspace. Wx Deviations greater than 10nm RIGHT of track (No Comms),",
+    "options": [
+      {
+        "id": "68e34e254155f25dcbcde14c",
+        "text": "Climb 300ft"
+      },
+      {
+        "id": "68e34e254155f25dcbcde14d",
+        "text": "Descend 300ft"
+      },
+      {
+        "id": "68e34e254155f25dcbcde14e",
+        "text": "Climb 500ft"
+      },
+      {
+        "id": "68e34e254155f25dcbcde14f",
+        "text": "Descend 500ft"
+      }
+    ],
+    "correct": [
+      "68e34e254155f25dcbcde14c"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 17,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What are the recommended thunderstorm avoidance criteria?",
+    "options": [
+      {
+        "id": "68e34e7d4155f25dcbcde183",
+        "text": "Avoid thunderstorms in altitude by 1,000' for every 10kts of wind at altitude, Avoid by at least 20nm on the upwind side"
+      },
+      {
+        "id": "68e34e7d4155f25dcbcde184",
+        "text": "Avoid thunderstorms in altitude by 2,000' for every 20kts of wind at altitude, Avoid by at least 10nm on the upwind side"
+      },
+      {
+        "id": "68e34e7d4155f25dcbcde185",
+        "text": "Avoid thunderstorms in altitude by 500' for every 10kts of wind at altitude, Avoid by at least 30nm on the upwind side"
+      },
+      {
+        "id": "68e34e7d4155f25dcbcde186",
+        "text": "Avoid thunderstorms in altitude by 5,000' for every 10kts of wind at altitude, Avoid by at least 50nm on the upwind side"
+      }
+    ],
+    "correct": [
+      "68e34e7d4155f25dcbcde183"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 18,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is VMO?",
+    "options": [
+      {
+        "id": "68e34ef44155f25dcbcde1ba",
+        "text": "Maximum operating speed"
+      },
+      {
+        "id": "68e34ef44155f25dcbcde1bb",
+        "text": "Maximum speed with landing gear extended"
+      },
+      {
+        "id": "68e34ef44155f25dcbcde1bc",
+        "text": "Maximum operating limit speed"
+      },
+      {
+        "id": "68e34ef44155f25dcbcde1bd",
+        "text": "Maximum speed with flap extended"
+      }
+    ],
+    "correct": [
+      "68e34ef44155f25dcbcde1ba"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 19,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is a MEA and what does it look like? (Find it on the chart)",
+    "options": [
+      {
+        "id": "68e34ff24155f25dcbcde1f1",
+        "text": "MEA (Maximum Enroute Altitude). Highest published altitude between radio\nfixes. Blue circle"
+      },
+      {
+        "id": "68e34ff24155f25dcbcde1f2",
+        "text": "MEA (Minimum Enroute Altitude). Lowest published altitude between radio fixes. Red circle"
+      },
+      {
+        "id": "68e34ff24155f25dcbcde1f3",
+        "text": "MEA (Minimum Enroute Airfield). Lowest published airfield between radio fixes. Yellow circle"
+      },
+      {
+        "id": "68e34ff24155f25dcbcde1f4",
+        "text": "MEA (Minor Enroute Airfield). Lowest published airfield between radio fixes. Orange circle."
+      }
+    ],
+    "correct": [
+      "68e34ff24155f25dcbcde1f2"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 20,
+    "type": "MCQ",
+    "question": "(JEPPESEN) When cleared for an approach and not established on that approach procedure, when can you descend?",
+    "options": [
+      {
+        "id": "68e350994155f25dcbcde228",
+        "text": "Maintain the last assigned heading until the aircraft is established with the landing runway in sight"
+      },
+      {
+        "id": "68e350994155f25dcbcde229",
+        "text": "At pilot's discretion"
+      },
+      {
+        "id": "68e350994155f25dcbcde22a",
+        "text": "Maintain the last assigned altitude unless a different altitude is assigned by ATC, or until the aircraft is established on a segment of a published route or instrument approach procedure"
+      },
+      {
+        "id": "68e350994155f25dcbcde22b",
+        "text": "Maintain the FAF crossing altitude until the aircraft is established on a segment of a published route or instrument approach procedure"
+      }
+    ],
+    "correct": [
+      "68e350994155f25dcbcde22a"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 21,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is VFE",
+    "options": [
+      {
+        "id": "68e351174155f25dcbcde25f",
+        "text": "Minimum flap extended speed"
+      },
+      {
+        "id": "68e351174155f25dcbcde260",
+        "text": "Maximum flap operation speed"
+      },
+      {
+        "id": "68e351174155f25dcbcde261",
+        "text": "Minimum flap operation speed"
+      },
+      {
+        "id": "68e351174155f25dcbcde262",
+        "text": "Maximum flap extended speed"
+      }
+    ],
+    "correct": [
+      "68e351174155f25dcbcde262"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 22,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is Route MORA?",
+    "options": [
+      {
+        "id": "68e351544155f25dcbcde296",
+        "text": "Route Minimum On Route Altitude. Th e Route MORA altitude provides clearance within 10nm of the route centerline."
+      },
+      {
+        "id": "68e351544155f25dcbcde297",
+        "text": "Route Minimum Off Route Altitude. Th e Route MORA altitude provides clearance within 10nm of the route centerline."
+      },
+      {
+        "id": "68e351544155f25dcbcde298",
+        "text": "Route Minimum Off Route Altitude. Th e Route MORA altitude provides clearance within 20nm of the route centerline."
+      },
+      {
+        "id": "68e351544155f25dcbcde299",
+        "text": "Route Minimum On Route Altitude. Th e Route MORA altitude provides clearance within 10nm of the route centerline."
+      }
+    ],
+    "correct": [
+      "68e351544155f25dcbcde297"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 23,
+    "type": "MCQ",
+    "question": "(JEPPESEN) On a Jeppesen approach chart, what does the below symbol represent (refer to diagram)?",
+    "options": [
+      {
+        "id": "68e351b64155f25dcbcde2cd",
+        "text": "MSA based on Airport Reference Point"
+      },
+      {
+        "id": "68e351b64155f25dcbcde2ce",
+        "text": "Airfield reference point elevation"
+      },
+      {
+        "id": "68e351b64155f25dcbcde2cf",
+        "text": "Minimum Secondary Approach Radar coverage"
+      },
+      {
+        "id": "68e351b64155f25dcbcde2d0",
+        "text": "Maximum surface"
+      }
+    ],
+    "correct": [
+      "68e351b64155f25dcbcde2cd"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 24,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Minimum Vectoring Altitude.\nThe lowest MSL altitude at which an IFR aircraft will be vectored by a radar controller, except as otherwise authorised for radar approaches, departures and missed approaches. This altitude meets IFR obstacle clearance criteria. It may be lower than the MEA, and the charts are normally only available to controllers",
+    "options": [
+      {
+        "id": "68e3520b4155f25dcbcde304",
+        "text": "True"
+      },
+      {
+        "id": "68e3520b4155f25dcbcde305",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e3520b4155f25dcbcde304"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 25,
+    "type": "MCQ",
+    "question": "(JEPPESEN) How is an aircraft's category\ndetermined?",
+    "options": [
+      {
+        "id": "68e352994155f25dcbcde33b",
+        "text": "1.6 times stall speed in the landing configuration at maximum gross landing weight"
+      },
+      {
+        "id": "68e352994155f25dcbcde33c",
+        "text": "1.4 times stall speed in the landing configuration at maximum gross landing weight"
+      },
+      {
+        "id": "68e352994155f25dcbcde33d",
+        "text": "1.3 times stall speed in the landing configuration at maximum gross landing weight"
+      },
+      {
+        "id": "68e352994155f25dcbcde33e",
+        "text": "2.3 times stall speed in the landing configuration at maximum gross landing weight"
+      }
+    ],
+    "correct": [
+      "68e352994155f25dcbcde33d"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 26,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What denotes an ILS critical area?",
+    "options": [
+      {
+        "id": "68e352e44155f25dcbcde372",
+        "text": "Yellow ladder like symbol on the taxiway"
+      },
+      {
+        "id": "68e352e44155f25dcbcde373",
+        "text": "White ladder like symbol on the runway"
+      },
+      {
+        "id": "68e352e44155f25dcbcde374",
+        "text": "Yellow and white ladder like symbol on the taxiway"
+      },
+      {
+        "id": "68e352e44155f25dcbcde375",
+        "text": "Green light along the centerline."
+      }
+    ],
+    "correct": [
+      "68e352e44155f25dcbcde372"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 27,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is required for thunderstorm formation?",
+    "options": [
+      {
+        "id": "68e353214155f25dcbcde3a9",
+        "text": "Unstable lapse rate"
+      },
+      {
+        "id": "68e353214155f25dcbcde3aa",
+        "text": "Warm moist air"
+      },
+      {
+        "id": "68e353214155f25dcbcde3ab",
+        "text": "Lifting action"
+      },
+      {
+        "id": "68e353214155f25dcbcde3ac",
+        "text": "All of the above"
+      }
+    ],
+    "correct": [
+      "68e353214155f25dcbcde3ac"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 28,
+    "type": "MCQ",
+    "question": "(JEPPESEN) On a Jeppesen approach chart, what does the below represent (refer to diagram)?",
+    "options": [
+      {
+        "id": "68e353644155f25dcbcde3e0",
+        "text": "Runway End Identifier Lights, no PAPI or Approach Lighting System"
+      },
+      {
+        "id": "68e353644155f25dcbcde3e1",
+        "text": "Runway End Identifier Lights, PAPI on both sides of the runway and Approach Lighting System with Sequenced Flashing Lights"
+      },
+      {
+        "id": "68e353644155f25dcbcde3e2",
+        "text": "No Runway End Identifier Lights, PAPI and Approach Lighting System"
+      },
+      {
+        "id": "68e353644155f25dcbcde3e3",
+        "text": "VASI available on both sides of the runway, runway centerline lights and approach lighting system"
+      }
+    ],
+    "correct": [
+      "68e353644155f25dcbcde3e1"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 29,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Where are the changeover points located?",
+    "options": [
+      {
+        "id": "68e353e84155f25dcbcde417",
+        "text": "The changeover point is located midway between two airfields"
+      },
+      {
+        "id": "68e353e84155f25dcbcde418",
+        "text": "The changeover point is located in the script at the top of the approach plate"
+      },
+      {
+        "id": "68e353e84155f25dcbcde419",
+        "text": "The changeover point is located at the bottom of the approach plate, in a graphical representation"
+      },
+      {
+        "id": "68e353e84155f25dcbcde41a",
+        "text": "The changeover point is located midway between two navigation facilities or as specified by the changeover point symbol."
+      }
+    ],
+    "correct": [
+      "68e353e84155f25dcbcde41a"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 30,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is a movement area? The runways, taxiways, and other areas of an airport/heliport which are utilised for taxiing, takeoff, and landing of aircraft, exclusive of loading ramps and parking areas. At those airports/heliports with a tower, specific approval for entry onto the movement area must be obtained from ATC.",
+    "options": [
+      {
+        "id": "68e3544b4155f25dcbcde44e",
+        "text": "True"
+      },
+      {
+        "id": "68e3544b4155f25dcbcde44f",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e3544b4155f25dcbcde44e"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 31,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is windshear? Windshear is a change in wind speed and/or direction over a short distance, either horizontally or vertically",
+    "options": [
+      {
+        "id": "68e3548b4155f25dcbcde489",
+        "text": "True"
+      },
+      {
+        "id": "68e3548b4155f25dcbcde48a",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e3548b4155f25dcbcde489"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 32,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Minimum Descent Altitude.\nThe lowest altitude, expressed in feet above mean seal level, to which descent is authorised on final approach or during circle-to-land manoeuvring in execution of a standard instrument approach procedure where no electronic glide slope is provided. (non-precision approaches)",
+    "options": [
+      {
+        "id": "68e354aa4155f25dcbcde4c0",
+        "text": "True"
+      },
+      {
+        "id": "68e354aa4155f25dcbcde4c1",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e354aa4155f25dcbcde4c0"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 33,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What does the \"D\" mean in the VOR information box?",
+    "options": [
+      {
+        "id": "68e354e74155f25dcbcde4f7",
+        "text": "Paired DME capability"
+      },
+      {
+        "id": "68e354e74155f25dcbcde4f8",
+        "text": "Direct"
+      },
+      {
+        "id": "68e354e74155f25dcbcde4f9",
+        "text": "No DME capability"
+      }
+    ],
+    "correct": [
+      "68e354e74155f25dcbcde4f7"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 34,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Where is the ILS MAP?",
+    "options": [
+      {
+        "id": "68e3550b4155f25dcbcde52e",
+        "text": "At Decision Height"
+      },
+      {
+        "id": "68e3550b4155f25dcbcde52f",
+        "text": "At the FAF"
+      },
+      {
+        "id": "68e3550b4155f25dcbcde530",
+        "text": "At the inner marker"
+      },
+      {
+        "id": "68e3550b4155f25dcbcde531",
+        "text": "Crossing the threshold"
+      }
+    ],
+    "correct": [
+      "68e3550b4155f25dcbcde52e"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 35,
+    "type": "MCQ",
+    "question": "(JEPPESEN) On a Jeppesen approach chart, what does the black arrow (refer to diagram) represent?",
+    "options": [
+      {
+        "id": "68e3553e4155f25dcbcde565",
+        "text": "The reference point"
+      },
+      {
+        "id": "68e3553e4155f25dcbcde566",
+        "text": "The highest point on the chart"
+      },
+      {
+        "id": "68e3553e4155f25dcbcde567",
+        "text": "Wind direction"
+      },
+      {
+        "id": "68e3553e4155f25dcbcde568",
+        "text": "Location of the airport."
+      }
+    ],
+    "correct": [
+      "68e3553e4155f25dcbcde566"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 36,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) After Take-Off, when does the A/THR become ACTIVE?",
+    "options": [
+      {
+        "id": "68e355874155f25dcbcde59c",
+        "text": "1500 feet above airfield elevation"
+      },
+      {
+        "id": "68e355874155f25dcbcde59d",
+        "text": "1500 feet R.A."
+      },
+      {
+        "id": "68e355874155f25dcbcde59e",
+        "text": "Thrust Reduction altitude"
+      },
+      {
+        "id": "68e355874155f25dcbcde59f",
+        "text": "Acceleration altitude"
+      }
+    ],
+    "correct": [
+      "68e355874155f25dcbcde59e"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 37,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What are the Power Plant Starter limitations?",
+    "options": [
+      {
+        "id": "68e355d54155f25dcbcde5d3",
+        "text": "The maximum speed for starter engagement is 20% N1."
+      },
+      {
+        "id": "68e355d54155f25dcbcde5d4",
+        "text": "The maximum speed for starter engagement is 30% N2."
+      },
+      {
+        "id": "68e355d54155f25dcbcde5d5",
+        "text": "After 3 failed start attempts maintenance action is necessary."
+      },
+      {
+        "id": "68e355d54155f25dcbcde5d6",
+        "text": "After 3 failed start attempts, allow 30 minutes cooling."
+      }
+    ],
+    "correct": [
+      "68e355d54155f25dcbcde5d6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 38,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What is the maximum wind speed for cabin door operation?",
+    "options": [
+      {
+        "id": "68e356104155f25dcbcde60a",
+        "text": "70 knots"
+      },
+      {
+        "id": "68e356104155f25dcbcde60b",
+        "text": "65 knots"
+      },
+      {
+        "id": "68e356104155f25dcbcde60c",
+        "text": "55 knots (gusting 60 knots)"
+      },
+      {
+        "id": "68e356104155f25dcbcde60d",
+        "text": "52 knots"
+      }
+    ],
+    "correct": [
+      "68e356104155f25dcbcde60b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 39,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) The Avionics Vent\nSystem has two \"conditions\" - GROUND and FLIGHT. \nWhen does the transition from GROUND to FLIGHT occur?",
+    "options": [
+      {
+        "id": "68e3563d4155f25dcbcde641",
+        "text": "After second engine start"
+      },
+      {
+        "id": "68e3563d4155f25dcbcde642",
+        "text": "At lift-off and at 100 kts"
+      },
+      {
+        "id": "68e3563d4155f25dcbcde643",
+        "text": "On the take-off roll"
+      },
+      {
+        "id": "68e3563d4155f25dcbcde644",
+        "text": "When the thrust is set for take-off."
+      }
+    ],
+    "correct": [
+      "68e3563d4155f25dcbcde644"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 40,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Taxi. FO presses ECAM TO CONFIG p/b when 'CABIN READY' is still blue. What happens?",
+    "options": [
+      {
+        "id": "68e356974155f25dcbcde678",
+        "text": "ECAM - Red Master Warning"
+      },
+      {
+        "id": "68e356974155f25dcbcde679",
+        "text": "ECAM - Amber Master Caution"
+      },
+      {
+        "id": "68e356974155f25dcbcde67a",
+        "text": "TO CONFIG remains BLUE"
+      },
+      {
+        "id": "68e356974155f25dcbcde67b",
+        "text": "TO CONFIG normal GREEN"
+      }
+    ],
+    "correct": [
+      "68e356974155f25dcbcde67b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 41,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) If an Emergency Turn is prescribed for takeoff",
+    "options": [
+      {
+        "id": "68e357084155f25dcbcde6af",
+        "text": "It also applies for a go-around"
+      },
+      {
+        "id": "68e357084155f25dcbcde6b0",
+        "text": "It does not apply for a go-around"
+      }
+    ],
+    "correct": [
+      "68e357084155f25dcbcde6b0"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 42,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) A half amber box around the FOB appears when:",
+    "options": [
+      {
+        "id": "68e357394155f25dcbcde6e6",
+        "text": "The fuel quantity is not all useable"
+      },
+      {
+        "id": "68e357394155f25dcbcde6e7",
+        "text": "If there is degraded data from the FQI"
+      },
+      {
+        "id": "68e357394155f25dcbcde6e8",
+        "text": "During defueling of the aircraft"
+      },
+      {
+        "id": "68e357394155f25dcbcde6e9",
+        "text": "All of the above"
+      }
+    ],
+    "correct": [
+      "68e357394155f25dcbcde6e6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 43,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) After T/O, when does SRS (FMA) change to CLB",
+    "options": [
+      {
+        "id": "68e357734155f25dcbcde71d",
+        "text": "When the thrust levers are placed in the climb detent"
+      },
+      {
+        "id": "68e357734155f25dcbcde71e",
+        "text": "After SLAT retraction"
+      },
+      {
+        "id": "68e357734155f25dcbcde71f",
+        "text": "When passing acceleration altitude"
+      },
+      {
+        "id": "68e357734155f25dcbcde720",
+        "text": "When passing thrust reduction altitude."
+      }
+    ],
+    "correct": [
+      "68e357734155f25dcbcde71f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 44,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) On the approach to land, what automatically activates the igniters?",
+    "options": [
+      {
+        "id": "68e357f54155f25dcbcde754",
+        "text": "Selecting Config 1"
+      },
+      {
+        "id": "68e357f54155f25dcbcde755",
+        "text": "Selecting Gear Down"
+      },
+      {
+        "id": "68e357f54155f25dcbcde756",
+        "text": "Passing 2500 R.A."
+      },
+      {
+        "id": "68e357f54155f25dcbcde757",
+        "text": "Selecting Config 2 from Config 1"
+      }
+    ],
+    "correct": [
+      "68e357f54155f25dcbcde754"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 45,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) AUTOBRK MED. WET/SLIPPERY RWY. After touching down NO DECEL LIGHT on the Autobrake Panel. Immediate actions?",
+    "options": [
+      {
+        "id": "68e358344155f25dcbcde78b",
+        "text": "Deselect AUTO BRAKE MED on the Panel, FULL REVERSERS, N/Wheel STEER OFF"
+      },
+      {
+        "id": "68e358344155f25dcbcde78c",
+        "text": "\"Manual Braking\" step firmly constant pressure"
+      },
+      {
+        "id": "68e358344155f25dcbcde78d",
+        "text": "\"Manual Braking\" Short and Successful Applications monitor < 1000psi Accumulator"
+      },
+      {
+        "id": "68e358344155f25dcbcde78e",
+        "text": "Continue to rely on the \"AUTOBRAKES\""
+      }
+    ],
+    "correct": [
+      "68e358344155f25dcbcde78e"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 46,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) When does normal pressurisation occur?",
+    "options": [
+      {
+        "id": "68e358a24155f25dcbcde7c2",
+        "text": "Pressurisation occurs during the takeoff roll"
+      },
+      {
+        "id": "68e358a24155f25dcbcde7c3",
+        "text": "Pressurisation occurs during taxi for takeoff"
+      },
+      {
+        "id": "68e358a24155f25dcbcde7c4",
+        "text": "After second engine start"
+      },
+      {
+        "id": "68e358a24155f25dcbcde7c5",
+        "text": "After rotation."
+      }
+    ],
+    "correct": [
+      "68e358a24155f25dcbcde7c2"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 47,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What does the green arrow on the EWD at bottom center signify?",
+    "options": [
+      {
+        "id": "68e358f64155f25dcbcde7f9",
+        "text": "Refer to the S.D. for more information"
+      },
+      {
+        "id": "68e358f64155f25dcbcde7fa",
+        "text": "There is more information. To access it, press the CLR button"
+      },
+      {
+        "id": "68e358f64155f25dcbcde7fb",
+        "text": "There is more information. To access it, press the STS button"
+      },
+      {
+        "id": "68e358f64155f25dcbcde7fc",
+        "text": "You should press the emergency cancel button."
+      }
+    ],
+    "correct": [
+      "68e358f64155f25dcbcde7fa"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 48,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What does \"F\" speed represent at take-off on the IAS strip?",
+    "options": [
+      {
+        "id": "68e3593a4155f25dcbcde830",
+        "text": "Minimum speed to retract flaps from FLAP 3 to FLAP 1"
+      },
+      {
+        "id": "68e3593a4155f25dcbcde831",
+        "text": "Minimum speed to retract flaps from FLAP FULL to FLAP 3"
+      },
+      {
+        "id": "68e3593a4155f25dcbcde832",
+        "text": "Minimum speed for present flap setting"
+      },
+      {
+        "id": "68e3593a4155f25dcbcde833",
+        "text": "Minimum speed for selecting one more stage of flaps."
+      }
+    ],
+    "correct": [
+      "68e3593a4155f25dcbcde830"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 49,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Following a TCAS \"CLIMB\" message, what are the initial actions?",
+    "options": [
+      {
+        "id": "68e359884155f25dcbcde867",
+        "text": "AP OFF: TOGA POWER: VERT SPD to\nGreen Band"
+      },
+      {
+        "id": "68e359884155f25dcbcde868",
+        "text": "ATHR OFF: VERT SPD to Green Band"
+      },
+      {
+        "id": "68e359884155f25dcbcde869",
+        "text": "AP OFF: FDs OFF: VERT SPD to Green\nBand"
+      },
+      {
+        "id": "68e359884155f25dcbcde86a",
+        "text": "V/S SELECT +1500: CLB power"
+      }
+    ],
+    "correct": [
+      "68e359884155f25dcbcde869"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 50,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What does FADEC do if there is no ignition during an automatic start cycle?",
+    "options": [
+      {
+        "id": "68e35a124155f25dcbcde89e",
+        "text": "Show an ECAM message and the crew must perform a dry crank"
+      },
+      {
+        "id": "68e35a124155f25dcbcde89f",
+        "text": "If no EGT after 30 seconds, it will activate the other igniter"
+      },
+      {
+        "id": "68e35a124155f25dcbcde8a0",
+        "text": "Abort the start, then attempt another start using the other igniter"
+      },
+      {
+        "id": "68e35a124155f25dcbcde8a1",
+        "text": "Abort the start and perform a dry crank"
+      }
+    ],
+    "correct": [
+      "68e35a124155f25dcbcde8a1"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 51,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) When will Approach Phase be automatically activated?",
+    "options": [
+      {
+        "id": "68e35a534155f25dcbcde8d5",
+        "text": "5700 ft"
+      },
+      {
+        "id": "68e35a534155f25dcbcde8d6",
+        "text": "7200 ft"
+      },
+      {
+        "id": "68e35a534155f25dcbcde8d7",
+        "text": "Overflying the deceleration point"
+      },
+      {
+        "id": "68e35a534155f25dcbcde8d8",
+        "text": "When Approach Mode is selected on the FCU"
+      }
+    ],
+    "correct": [
+      "68e35a534155f25dcbcde8d7"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 52,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) During acceleration on the initial climb-out (Config. 1+F) with no movement of the flap handle, what will happen?",
+    "options": [
+      {
+        "id": "68e35a984155f25dcbcde90c",
+        "text": "The FLAPS will auto-retract at 210kts"
+      },
+      {
+        "id": "68e35a984155f25dcbcde90d",
+        "text": "The SLATS will auto-retract at 210kts"
+      },
+      {
+        "id": "68e35a984155f25dcbcde90e",
+        "text": "The FLAPS and SLATS will retract at 210kts"
+      },
+      {
+        "id": "68e35a984155f25dcbcde90f",
+        "text": "An overspeed warning will be activated at 220kts."
+      }
+    ],
+    "correct": [
+      "68e35a984155f25dcbcde90c"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 53,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) If Autopilot / Autothrust off and bank angle of 45 degrees is exceeded; what happens?",
+    "options": [
+      {
+        "id": "68e35adb4155f25dcbcde943",
+        "text": "The Flight Director (only) is no longer displayed"
+      },
+      {
+        "id": "68e35adb4155f25dcbcde944",
+        "text": "The FMA lateral and vertical modes (only) are no longer displayed"
+      },
+      {
+        "id": "68e35adb4155f25dcbcde945",
+        "text": "The Flight Director and its associated\nFMAs are no longer displayed"
+      },
+      {
+        "id": "68e35adb4155f25dcbcde946",
+        "text": "The aircraft goes into Alternate Law."
+      }
+    ],
+    "correct": [
+      "68e35adb4155f25dcbcde943"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 54,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) TOW 75T. Calculate green dot speed?",
+    "options": [
+      {
+        "id": "68e35b214155f25dcbcde97a",
+        "text": "230kt"
+      },
+      {
+        "id": "68e35b214155f25dcbcde97b",
+        "text": "225kt"
+      },
+      {
+        "id": "68e35b214155f25dcbcde97c",
+        "text": "220kt"
+      },
+      {
+        "id": "68e35b214155f25dcbcde97d",
+        "text": "215kt"
+      }
+    ],
+    "correct": [
+      "68e35b214155f25dcbcde97b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 55,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) When can the RAT be restored?",
+    "options": [
+      {
+        "id": "68e35c744155f25dcbcde9b1",
+        "text": "At any time"
+      },
+      {
+        "id": "68e35c744155f25dcbcde9b2",
+        "text": "Below 140 kts"
+      },
+      {
+        "id": "68e35c744155f25dcbcde9b3",
+        "text": "Below 100 kts"
+      },
+      {
+        "id": "68e35c744155f25dcbcde9b4",
+        "text": "On the ground only."
+      }
+    ],
+    "correct": [
+      "68e35c744155f25dcbcde9b4"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 56,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What are the initial actions, after selecting MAX REVERSE, in event of loss of braking when Autobrake is selected OFF?",
+    "options": [
+      {
+        "id": "68e35cb74155f25dcbcde9e8",
+        "text": "Recycle A/SKID & NW STEERING switch use brakes normal"
+      },
+      {
+        "id": "68e35cb74155f25dcbcde9e9",
+        "text": "Apply Parking Brake intermittently max\n1000 psi"
+      },
+      {
+        "id": "68e35cb74155f25dcbcde9ea",
+        "text": "Switch to ALTN BRAKING, brakes use max 1000 psi"
+      },
+      {
+        "id": "68e35cb74155f25dcbcde9eb",
+        "text": "Brakes release, A/SKID & NW STEERING off, brakes max 1000 psi."
+      }
+    ],
+    "correct": [
+      "68e35cb74155f25dcbcde9eb"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 57,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) During a manual start, what does the MAN START pushbutton do?",
+    "options": [
+      {
+        "id": "68e35cfe4155f25dcbcdea1f",
+        "text": "It controls the FUEL VALVE"
+      },
+      {
+        "id": "68e35cfe4155f25dcbcdea20",
+        "text": "It controls the START VALVE and the FUEL VALVES"
+      },
+      {
+        "id": "68e35cfe4155f25dcbcdea21",
+        "text": "It opens the start valve and must be selected OFF to close the start valve"
+      },
+      {
+        "id": "68e35cfe4155f25dcbcdea22",
+        "text": "It opens the start valve: the start valve will close automatically."
+      }
+    ],
+    "correct": [
+      "68e35cfe4155f25dcbcdea22"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 58,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) With the loss of all generators, the RAT powers the Emergency Generator:",
+    "options": [
+      {
+        "id": "68e35d384155f25dcbcdea56",
+        "text": "through the BLUE hydraulic system"
+      },
+      {
+        "id": "68e35d384155f25dcbcdea57",
+        "text": "through the GREEN hydraulic system"
+      },
+      {
+        "id": "68e35d384155f25dcbcdea58",
+        "text": "through the YELLOW hydraulic system"
+      },
+      {
+        "id": "68e35d384155f25dcbcdea59",
+        "text": "Directly"
+      }
+    ],
+    "correct": [
+      "68e35d384155f25dcbcdea56"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 59,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) The normal operating pressure of the Blue, Green and Yellow hydraulic systems is:",
+    "options": [
+      {
+        "id": "68e35d6f4155f25dcbcdea8d",
+        "text": "2500 PSI"
+      },
+      {
+        "id": "68e35d6f4155f25dcbcdea8e",
+        "text": "3000 PSI (2500 PSI powered by the RAT)"
+      },
+      {
+        "id": "68e35d6f4155f25dcbcdea8f",
+        "text": "300 PSI (2000 PSI powered by the RAT)"
+      },
+      {
+        "id": "68e35d6f4155f25dcbcdea90",
+        "text": "2500 PSI (2000 PSI powered by the RAT)"
+      }
+    ],
+    "correct": [
+      "68e35d6f4155f25dcbcdea8e"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 60,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Approaching the parking bay, if ACCU pressure is not normal (low ACCU press);",
+    "options": [
+      {
+        "id": "68e35db94155f25dcbcdeac4",
+        "text": "Stop aircraft and request tow truck"
+      },
+      {
+        "id": "68e35db94155f25dcbcdeac5",
+        "text": "Continue and shutdown normally. Put in aircraft technical logbook"
+      },
+      {
+        "id": "68e35db94155f25dcbcdeac6",
+        "text": "Ensure chocks in place prior to ENG 1 shutdown"
+      },
+      {
+        "id": "68e35db94155f25dcbcdeac7",
+        "text": "Cycle NWS/Antiskid switch OFF / ON to reset system."
+      }
+    ],
+    "correct": [
+      "68e35db94155f25dcbcdeac6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 61,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What is the minimum theoretical pavement width for a 180 degree turn?",
+    "options": [
+      {
+        "id": "68e35e094155f25dcbcdeafb",
+        "text": "18m"
+      },
+      {
+        "id": "68e35e094155f25dcbcdeafc",
+        "text": "22.8m"
+      },
+      {
+        "id": "68e35e094155f25dcbcdeafd",
+        "text": "28.2m"
+      },
+      {
+        "id": "68e35e094155f25dcbcdeafe",
+        "text": "32m"
+      }
+    ],
+    "correct": [
+      "68e35e094155f25dcbcdeafc"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 62,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) If extended the speed brakes will automatically retract when:",
+    "options": [
+      {
+        "id": "68e35e4b4155f25dcbcdeb32",
+        "text": "TOGA is selected"
+      },
+      {
+        "id": "68e35e4b4155f25dcbcdeb33",
+        "text": "Flaps FULL is selected"
+      },
+      {
+        "id": "68e35e4b4155f25dcbcdeb34",
+        "text": "Thrust levers are above the MCT detent"
+      },
+      {
+        "id": "68e35e4b4155f25dcbcdeb35",
+        "text": "All of the above"
+      }
+    ],
+    "correct": [
+      "68e35e4b4155f25dcbcdeb35"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 63,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Minimum altitude for engagement of the autopilot after takeoff is:",
+    "options": [
+      {
+        "id": "68e35e854155f25dcbcdeb69",
+        "text": "50 ft"
+      },
+      {
+        "id": "68e35e854155f25dcbcdeb6a",
+        "text": "100 ft"
+      },
+      {
+        "id": "68e35e854155f25dcbcdeb6b",
+        "text": "200 ft"
+      },
+      {
+        "id": "68e35e854155f25dcbcdeb6c",
+        "text": "220 ft"
+      }
+    ],
+    "correct": [
+      "68e35e854155f25dcbcdeb6a"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 64,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) For how many seconds must the takeover pushbutton switch be depressed to latch priority to that side stick:",
+    "options": [
+      {
+        "id": "68e35ebb4155f25dcbcdeba0",
+        "text": "50 seconds"
+      },
+      {
+        "id": "68e35ebb4155f25dcbcdeba1",
+        "text": "40 seconds"
+      },
+      {
+        "id": "68e35ebb4155f25dcbcdeba2",
+        "text": "30 seconds"
+      },
+      {
+        "id": "68e35ebb4155f25dcbcdeba3",
+        "text": "20 seconds"
+      }
+    ],
+    "correct": [
+      "68e35ebb4155f25dcbcdeba1"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 65,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Maximum ZFW for A320 ceo aircraft is:",
+    "options": [
+      {
+        "id": "68e35ee54155f25dcbcdebd7",
+        "text": "64,500 kg"
+      },
+      {
+        "id": "68e35ee54155f25dcbcdebd8",
+        "text": "77,400 kg"
+      },
+      {
+        "id": "68e35ee54155f25dcbcdebd9",
+        "text": "62,500 kg"
+      },
+      {
+        "id": "68e35ee54155f25dcbcdebda",
+        "text": "61,000 kg"
+      }
+    ],
+    "correct": [
+      "68e35ee54155f25dcbcdebda"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 66,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What is the limiting altitude for use of APU bleed with one pack?",
+    "options": [
+      {
+        "id": "68e35f184155f25dcbcdec0e",
+        "text": "15,000 feet"
+      },
+      {
+        "id": "68e35f184155f25dcbcdec0f",
+        "text": "20,000 feet"
+      },
+      {
+        "id": "68e35f184155f25dcbcdec10",
+        "text": "25,000 feet"
+      },
+      {
+        "id": "68e35f184155f25dcbcdec11",
+        "text": "39,100 feet"
+      }
+    ],
+    "correct": [
+      "68e35f184155f25dcbcdec0f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 67,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Following Engine s tart, what idle parameters would be expected at ISA sea Level?",
+    "options": [
+      {
+        "id": "68e35f4f4155f25dcbcdec45",
+        "text": "N1 50% \nEGT 500°C \nN2 21%\nFF 550 kg/hr"
+      },
+      {
+        "id": "68e35f4f4155f25dcbcdec46",
+        "text": "N1 20% \nEGT 411°C \nN2 55%\nFF 350 kg/hr"
+      },
+      {
+        "id": "68e35f4f4155f25dcbcdec47",
+        "text": "N1 58% \nEGT 414°C \nN2 21%\nFF 350 kg/hr"
+      },
+      {
+        "id": "68e35f4f4155f25dcbcdec48",
+        "text": "N1 20% \nEGT 412°C \nN2 50%\nFF 550 kg/hr"
+      }
+    ],
+    "correct": [
+      "68e35f4f4155f25dcbcdec46"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 68,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) How many times can you reset a circuit breaker?",
+    "options": [
+      {
+        "id": "68e3602b4155f25dcbcdec7c",
+        "text": "Once."
+      },
+      {
+        "id": "68e3602b4155f25dcbcdec7d",
+        "text": "Once, if authorised by the procedures"
+      },
+      {
+        "id": "68e3602b4155f25dcbcdec7e",
+        "text": "Twice."
+      },
+      {
+        "id": "68e3602b4155f25dcbcdec7f",
+        "text": "Twice, if authorised by the procedures"
+      }
+    ],
+    "correct": [
+      "68e3602b4155f25dcbcdec7d"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 69,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) During cruise, you realised loadsheet error of 3.5 tones cargo missing from ZFW",
+    "options": [
+      {
+        "id": "68e360654155f25dcbcdecb3",
+        "text": "Disregard +-/5 tones error ok"
+      },
+      {
+        "id": "68e360654155f25dcbcdecb4",
+        "text": "Amend FMGC ZFW but disregard PFD & FMGC Speeds. Manually fly speeds\nfrom QRH."
+      },
+      {
+        "id": "68e360654155f25dcbcdecb5",
+        "text": "You cannot amend ZFW in flight. Just add additional 5-10 kts to your VAPP"
+      },
+      {
+        "id": "68e360654155f25dcbcdecb6",
+        "text": "Amend FMGC ZFW. Operate normally."
+      }
+    ],
+    "correct": [
+      "68e360654155f25dcbcdecb6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 70,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Rejected Takeoff.\nAirbus seriously recommends rejecting Takeoff for:",
+    "options": [
+      {
+        "id": "68e360d54155f25dcbcdecea",
+        "text": "Any ECAM WARN at any speeds during take-off roll before V1."
+      },
+      {
+        "id": "68e360d54155f25dcbcdeceb",
+        "text": "ONLY after 100kt, ECAM WARN ONLY"
+      },
+      {
+        "id": "68e360d54155f25dcbcdecec",
+        "text": "ONLY before 100kt, ECAM CAUT ONLY"
+      },
+      {
+        "id": "68e360d54155f25dcbcdeced",
+        "text": "AFTER V1-20kt, disregard ECAM any\nWARN/CAUT."
+      }
+    ],
+    "correct": [
+      "68e360d54155f25dcbcdecea"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 71,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) The thrust levers are in the CLB detent during cruise. The PF pushes Autothrust PB on the FCU, which statement is correct?",
+    "options": [
+      {
+        "id": "68e361794155f25dcbcded21",
+        "text": "Autothrust disconnects and thrust increases TO the CLB thrust value, FMA is blank."
+      },
+      {
+        "id": "68e361794155f25dcbcded22",
+        "text": "THR LK flashes amber on the FMA, the thrust is locked at its level prior to disconnection."
+      },
+      {
+        "id": "68e361794155f25dcbcded23",
+        "text": "TOGA LK engages, TOGA LK FMA appears"
+      },
+      {
+        "id": "68e361794155f25dcbcded24",
+        "text": "Autothrust remains engaged. It can only be disconnected by pushing the instinctive disconnect PB on the thrust levers, by flight crew setting both thrust Ievers to idle or the system loses one of its arming conditions."
+      }
+    ],
+    "correct": [
+      "68e361794155f25dcbcded22"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 72,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) During normal operation, idle reverse is permitted down to:",
+    "options": [
+      {
+        "id": "68e362d34155f25dcbcded58",
+        "text": "70 Kts"
+      },
+      {
+        "id": "68e362d34155f25dcbcded59",
+        "text": "20 Kts"
+      },
+      {
+        "id": "68e362d34155f25dcbcded5a",
+        "text": "Aircraft stopped"
+      },
+      {
+        "id": "68e362d34155f25dcbcded5b",
+        "text": "Taxi speed"
+      }
+    ],
+    "correct": [
+      "68e362d34155f25dcbcded5a"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 73,
+    "type": "MCQ",
+    "question": "During normal operation, reversers are stowed at...",
+    "options": [
+      {
+        "id": "68e3630f4155f25dcbcded8f",
+        "text": "Taxi speed"
+      },
+      {
+        "id": "68e3630f4155f25dcbcded90",
+        "text": "Aircraft stopped"
+      },
+      {
+        "id": "68e3630f4155f25dcbcded91",
+        "text": "20 kts"
+      },
+      {
+        "id": "68e3630f4155f25dcbcded92",
+        "text": "70 kts"
+      }
+    ],
+    "correct": [
+      "68e3630f4155f25dcbcded8f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 74,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) In the MEL \"remarks or exceptions\" column, what is signified by an (*) symbol",
+    "options": [
+      {
+        "id": "68e3643e4155f25dcbcdedc6",
+        "text": "A crew operational procedure."
+      },
+      {
+        "id": "68e3643e4155f25dcbcdedc7",
+        "text": "Maintenance action is required."
+      },
+      {
+        "id": "68e3643e4155f25dcbcdedc8",
+        "text": "Inoperative equipment must have a placard."
+      },
+      {
+        "id": "68e3643e4155f25dcbcdedc9",
+        "text": "Aircraft may operate back to base."
+      }
+    ],
+    "correct": [
+      "68e3643e4155f25dcbcdedc8"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 75,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) From FCOM how would you know that a checklist is not displayed on ECAM?",
+    "options": [
+      {
+        "id": "68e3657e4155f25dcbcdedfd",
+        "text": "it has a white header"
+      },
+      {
+        "id": "68e3657e4155f25dcbcdedfe",
+        "text": "it has a white header with black boxes at both ends"
+      },
+      {
+        "id": "68e3657e4155f25dcbcdedff",
+        "text": "it has grey header"
+      },
+      {
+        "id": "68e3657e4155f25dcbcdee00",
+        "text": "it has a black header"
+      }
+    ],
+    "correct": [
+      "68e3657e4155f25dcbcdedff"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 76,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Pressing the ECAM control panel RCL push-button switch ...",
+    "options": [
+      {
+        "id": "68e365b14155f25dcbcdee34",
+        "text": "...displays the STATUS page on the lower ECAM\"."
+      },
+      {
+        "id": "68e365b14155f25dcbcdee35",
+        "text": "...continuously scrolls through all the System Displays.\""
+      },
+      {
+        "id": "68e365b14155f25dcbcdee36",
+        "text": "..for more than 3 seconds, will recall any CANCELLED CAUTIONS\"."
+      },
+      {
+        "id": "68e365b14155f25dcbcdee37",
+        "text": "...displays the LANDING MEMO on the EWD."
+      }
+    ],
+    "correct": [
+      "68e365b14155f25dcbcdee36"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 77,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) On the EWD, when does magenta LDG INHIBIT appear automatically?",
+    "options": [
+      {
+        "id": "68e366284155f25dcbcdee6b",
+        "text": "Below 800 feet radio altitude."
+      },
+      {
+        "id": "68e366284155f25dcbcdee6c",
+        "text": "Below 2000 feet radio altitude."
+      },
+      {
+        "id": "68e366284155f25dcbcdee6d",
+        "text": "With selection of FLAP 2 on the approach."
+      },
+      {
+        "id": "68e366284155f25dcbcdee6e",
+        "text": "With selection of GEAR DOWN."
+      }
+    ],
+    "correct": [
+      "68e366284155f25dcbcdee6b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 78,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) When landing a serviceable aircraft with Flaps 3, what is the correct action on the GPWS panel?",
+    "options": [
+      {
+        "id": "68e366684155f25dcbcdeea2",
+        "text": "Switch OF the SYS switch B."
+      },
+      {
+        "id": "68e366684155f25dcbcdeea3",
+        "text": "Switch ON the G/S MODE switch."
+      },
+      {
+        "id": "68e366684155f25dcbcdeea4",
+        "text": "Switch ON the LDG FLAP 3 switch."
+      },
+      {
+        "id": "68e366684155f25dcbcdeea5",
+        "text": "Switch ON the FLAP MODE switch."
+      }
+    ],
+    "correct": [
+      "68e366684155f25dcbcdeea4"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 79,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) The ECAM CTL PANEL \"WHEEL\" push button switch has failed. What must you do to display the WHEEL page?",
+    "options": [
+      {
+        "id": "68e366ab4155f25dcbcdeed9",
+        "text": "Use the STS button."
+      },
+      {
+        "id": "68e366ab4155f25dcbcdeeda",
+        "text": "Use the ALL button."
+      },
+      {
+        "id": "68e366ab4155f25dcbcdeedb",
+        "text": "Transfer the SD to the F/O (or CAPT) using the SWTG PANEL."
+      },
+      {
+        "id": "68e366ab4155f25dcbcdeedc",
+        "text": "Use the RECAL button."
+      }
+    ],
+    "correct": [
+      "68e366ab4155f25dcbcdeeda"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 80,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Approaching the parking bay with ENG 2 shutdown you notice the ACCU PRESS is low;",
+    "options": [
+      {
+        "id": "68e366ec4155f25dcbcdef10",
+        "text": "You only have the park brake available."
+      },
+      {
+        "id": "68e366ec4155f25dcbcdef11",
+        "text": "Only ALTN Braking is available."
+      },
+      {
+        "id": "68e366ec4155f25dcbcdef12",
+        "text": "Normal Braking is available."
+      },
+      {
+        "id": "68e366ec4155f25dcbcdef13",
+        "text": "None of the above."
+      }
+    ],
+    "correct": [
+      "68e366ec4155f25dcbcdef12"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 81,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Which lights go off when the gear is retracted",
+    "options": [
+      {
+        "id": "68e367344155f25dcbcdef47",
+        "text": "Nose and Turn Off"
+      },
+      {
+        "id": "68e367344155f25dcbcdef48",
+        "text": "Turn off and Wing"
+      },
+      {
+        "id": "68e367344155f25dcbcdef49",
+        "text": "Nose and Land"
+      },
+      {
+        "id": "68e367344155f25dcbcdef4a",
+        "text": "Logo and Land"
+      }
+    ],
+    "correct": [
+      "68e367344155f25dcbcdef47"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 82,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What is the correct word to use when carrying out a Rejected Takeoff (RTO)?",
+    "options": [
+      {
+        "id": "68e367604155f25dcbcdef7e",
+        "text": "Reject"
+      },
+      {
+        "id": "68e367604155f25dcbcdef7f",
+        "text": "RTO"
+      },
+      {
+        "id": "68e367604155f25dcbcdef80",
+        "text": "Stop"
+      },
+      {
+        "id": "68e367604155f25dcbcdef81",
+        "text": "Abandon"
+      }
+    ],
+    "correct": [
+      "68e367604155f25dcbcdef80"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 83,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) An inflight failure of ENG No. 1 generator causes;",
+    "options": [
+      {
+        "id": "68e3678b4155f25dcbcdefb5",
+        "text": "The loss of AC 1 Bus and DC 1 Bus"
+      },
+      {
+        "id": "68e3678b4155f25dcbcdefb6",
+        "text": "Engine No. 2 generator automatically replaces the failed generator with the shedding of no systems"
+      },
+      {
+        "id": "68e3678b4155f25dcbcdefb7",
+        "text": "Engine No 2. generator automatically replaces the failed generator and sheds part of the galley load"
+      },
+      {
+        "id": "68e3678b4155f25dcbcdefb8",
+        "text": "None of the above"
+      }
+    ],
+    "correct": [
+      "68e3678b4155f25dcbcdefb7"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 84,
+    "type": "MCQ",
+    "question": "(JEPPESEN) On a Jeppesen approach chart, what does the Maltese cross (refer to diagram) represent?",
+    "options": [
+      {
+        "id": "68e367e84155f25dcbcdefec",
+        "text": "The final approach fix (FAF)"
+      },
+      {
+        "id": "68e367e84155f25dcbcdefed",
+        "text": "The outer marker"
+      },
+      {
+        "id": "68e367e84155f25dcbcdefee",
+        "text": "The initial approach fix (IAF)"
+      },
+      {
+        "id": "68e367e84155f25dcbcdefef",
+        "text": "The Intermediate Fix (IF)"
+      }
+    ],
+    "correct": [
+      "68e367e84155f25dcbcdefec"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 85,
+    "type": "MCQ",
+    "question": "(JEPPESEN) At what altitude are you required to have operable DME?",
+    "options": [
+      {
+        "id": "68e3686a4155f25dcbcdf023",
+        "text": "You must have DME to operate"
+      },
+      {
+        "id": "68e3686a4155f25dcbcdf024",
+        "text": "You must have DME to operate >FL240"
+      },
+      {
+        "id": "68e3686a4155f25dcbcdf025",
+        "text": "You must have DME to operate >FL140"
+      },
+      {
+        "id": "68e3686a4155f25dcbcdf026",
+        "text": "You must have DME to operate >FL340"
+      }
+    ],
+    "correct": [
+      "68e3686a4155f25dcbcdf024"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 86,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What does ($) mean in a METAR",
+    "options": [
+      {
+        "id": "68e368ab4155f25dcbcdf05a",
+        "text": "Maintenance needed on the system"
+      },
+      {
+        "id": "68e368ab4155f25dcbcdf05b",
+        "text": "You will be charged to use this service"
+      },
+      {
+        "id": "68e368ab4155f25dcbcdf05c",
+        "text": "Payment for use is in $ only"
+      },
+      {
+        "id": "68e368ab4155f25dcbcdf05d",
+        "text": "Maintenance is scheduled to take place on this VOR"
+      }
+    ],
+    "correct": [
+      "68e368ab4155f25dcbcdf05a"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 87,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Referencing the diagram under Jeppesen Quiz - Diagram 8 in your handout, Approaching TD VOR \"Cleared for the ILS\", the routing after TD would be?",
+    "options": [
+      {
+        "id": "68e368e04155f25dcbcdf091",
+        "text": "Route TD direct to RIVER"
+      },
+      {
+        "id": "68e368e04155f25dcbcdf092",
+        "text": "Route DT heading 343 await vectors from ATC"
+      },
+      {
+        "id": "68e368e04155f25dcbcdf093",
+        "text": "Route DT to 8DME on the 343Radial then commence the turn to RIVER"
+      },
+      {
+        "id": "68e368e04155f25dcbcdf094",
+        "text": "Maintain present heading until intercepting the LOC"
+      }
+    ],
+    "correct": [
+      "68e368e04155f25dcbcdf093"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 88,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What do you do if you go IMC while circling to land? If visual reference is lost while circling-to-land from an instrument approach, the missed approach specified for that particular procedure must be followed. To become established on the missed approach course, the pilot should make an initial climbing turn toward the landing runway and continue the turn until established on the missed approach course",
+    "options": [
+      {
+        "id": "68e369534155f25dcbcdf0c8",
+        "text": "True"
+      },
+      {
+        "id": "68e369534155f25dcbcdf0c9",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e369534155f25dcbcdf0c8"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 89,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Describe runway lighting",
+    "options": [
+      {
+        "id": "68e369c64155f25dcbcdf0ff",
+        "text": "Runway edge lights are white, except on instrument runways amber replaces white on the last 2,000' or ½the runway, whichever is less. The departure end lights are red. The approach end lights are green. Centerline lights are white until 3,000' remaining, then they alternate red and white for 2,000' and are then red for the last 1,000'"
+      },
+      {
+        "id": "68e369c64155f25dcbcdf100",
+        "text": "Runway edge lights are amber, except on instrument runways white replaces amber no the last 2,000' or ½the runway, whichever is less. The departure end lights are red. The approach end lights are green. Centerline lights are white until 3,000' remaining, then they alternate red and white for 2,000' and are then red for the last 1,000'"
+      },
+      {
+        "id": "68e369c64155f25dcbcdf101",
+        "text": "Runway edge lights are white, except on instrument runways amber replaces white on the last 2,000' or the runway, whichever is less. The departure end lights are green. The approach end lights are red. Centerline lights are white until 3,000' remaining, then they alternate red and white for 2,000' and are then red for the last 1,000'"
+      },
+      {
+        "id": "68e369c64155f25dcbcdf102",
+        "text": "Runway edge lights are white, except on instrument runways amber replaces white on the last 2,000' or ½the runway, whichever is less. The departure end lights are red. The approach end lights are green. Centerline lights are red until 3,000' remaining, then they alternate red and white for 2,000' and are then white for the last 1,000'"
+      }
+    ],
+    "correct": [
+      "68e369c64155f25dcbcdf0ff"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 90,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is QNH?",
+    "options": [
+      {
+        "id": "68e36aed4155f25dcbcdf136",
+        "text": "Altitude based on 1013 HPA"
+      },
+      {
+        "id": "68e36aed4155f25dcbcdf137",
+        "text": "Altitude based on airfield reference point"
+      },
+      {
+        "id": "68e36aed4155f25dcbcdf138",
+        "text": "Altitude based on local station pressure"
+      },
+      {
+        "id": "68e36aed4155f25dcbcdf139",
+        "text": "Altitude based on ISA conditions"
+      }
+    ],
+    "correct": [
+      "68e36aed4155f25dcbcdf138"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 91,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What does RAB07 mean in a METAR",
+    "options": [
+      {
+        "id": "68e36b4c4155f25dcbcdf16d",
+        "text": "Rabbit on runway 07"
+      },
+      {
+        "id": "68e36b4c4155f25dcbcdf16e",
+        "text": "Rain showers before time 07"
+      },
+      {
+        "id": "68e36b4c4155f25dcbcdf16f",
+        "text": "Rain began time 07 past the hour"
+      },
+      {
+        "id": "68e36b4c4155f25dcbcdf170",
+        "text": "Recent ALPHA BRAVOs ta 700'00:0"
+      }
+    ],
+    "correct": [
+      "68e36b4c4155f25dcbcdf16f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 92,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Height Above Touchdown is the height of the Decision Height or Minimum Descent Altitude above the highest runway elevation in the touchdown zone of the runway. That is published on instrument approach charts in conjunction with all straight-in minimums",
+    "options": [
+      {
+        "id": "68e36bb54155f25dcbcdf1a4",
+        "text": "True"
+      },
+      {
+        "id": "68e36bb54155f25dcbcdf1a5",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e36bb54155f25dcbcdf1a4"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 93,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Approx. Parameters \nPitch and Power Normal Flap Full Approach 64T",
+    "options": [
+      {
+        "id": "68e36bff4155f25dcbcdf1db",
+        "text": "4.5° / 42% N1"
+      },
+      {
+        "id": "68e36bff4155f25dcbcdf1dc",
+        "text": "2.5° / 44% N1"
+      },
+      {
+        "id": "68e36bff4155f25dcbcdf1dd",
+        "text": "4.5° / 50% N1"
+      },
+      {
+        "id": "68e36bff4155f25dcbcdf1de",
+        "text": "2.5° / 52% N1"
+      }
+    ],
+    "correct": [
+      "68e36bff4155f25dcbcdf1de"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 94,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) 25,000ft. GW 60T.\nCalculate green dot speed?",
+    "options": [
+      {
+        "id": "68e36c754155f25dcbcdf212",
+        "text": "200kt"
+      },
+      {
+        "id": "68e36c754155f25dcbcdf213",
+        "text": "205kt"
+      },
+      {
+        "id": "68e36c754155f25dcbcdf214",
+        "text": "195kt"
+      },
+      {
+        "id": "68e36c754155f25dcbcdf215",
+        "text": "190kt"
+      }
+    ],
+    "correct": [
+      "68e36c754155f25dcbcdf213"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 95,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) RED Windshear Ahead during takeoff roll below 100kts.",
+    "options": [
+      {
+        "id": "68e36cb54155f25dcbcdf249",
+        "text": "Reject takeoff"
+      },
+      {
+        "id": "68e36cb54155f25dcbcdf24a",
+        "text": "Select TOGA, rotate normally"
+      },
+      {
+        "id": "68e36cb54155f25dcbcdf24b",
+        "text": "Continue normally if no WINDSHEAR, WINDSHEAR"
+      },
+      {
+        "id": "68e36cb54155f25dcbcdf24c",
+        "text": "Continue and delay rotation"
+      }
+    ],
+    "correct": [
+      "68e36cb54155f25dcbcdf249"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 96,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) If an IDG is disconnected in flight:",
+    "options": [
+      {
+        "id": "68e36d024155f25dcbcdf280",
+        "text": "it can only be re-connected on the ground"
+      },
+      {
+        "id": "68e36d024155f25dcbcdf281",
+        "text": "one attempt at re-connecting in flight is allowed"
+      },
+      {
+        "id": "68e36d024155f25dcbcdf282",
+        "text": "two attempts at re-connecting in flight are allowed"
+      },
+      {
+        "id": "68e36d024155f25dcbcdf283",
+        "text": "Its associated FAULT light illuminates RED"
+      }
+    ],
+    "correct": [
+      "68e36d024155f25dcbcdf280"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 97,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) What is the maximum demonstrated crosswind for take-off and landing?",
+    "options": [
+      {
+        "id": "68e36d3f4155f25dcbcdf2b7",
+        "text": "29kts (gusting 38kts)"
+      },
+      {
+        "id": "68e36d3f4155f25dcbcdf2b8",
+        "text": "33kts (gusting 38kts)"
+      },
+      {
+        "id": "68e36d3f4155f25dcbcdf2b9",
+        "text": "29kts (gusting 33kts)"
+      },
+      {
+        "id": "68e36d3f4155f25dcbcdf2ba",
+        "text": "38kts (including gusts)"
+      }
+    ],
+    "correct": [
+      "68e36d3f4155f25dcbcdf2ba"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 98,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Each engine nacelle and pylon area is equipped with:",
+    "options": [
+      {
+        "id": "68e36d9e4155f25dcbcdf2ee",
+        "text": "two fire detection loops."
+      },
+      {
+        "id": "68e36d9e4155f25dcbcdf2ef",
+        "text": "two smoke detectors and two fire detection loops."
+      },
+      {
+        "id": "68e36d9e4155f25dcbcdf2f0",
+        "text": "a single fire detection loop."
+      },
+      {
+        "id": "68e36d9e4155f25dcbcdf2f1",
+        "text": "a single fire detection loop and a single smoke detector."
+      }
+    ],
+    "correct": [
+      "68e36d9e4155f25dcbcdf2ee"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 99,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) When the aircraft is in the Emergency Electrical Configuration.",
+    "options": [
+      {
+        "id": "68e36e714155f25dcbcdf325",
+        "text": "RMP's 1 & 2, and ACP's 1 & 2 are operative."
+      },
+      {
+        "id": "68e36e714155f25dcbcdf326",
+        "text": "RMP 1 and ACP's\n1 & 2 are operative."
+      },
+      {
+        "id": "68e36e714155f25dcbcdf327",
+        "text": "RMP 1 and ACP 1 are operative."
+      },
+      {
+        "id": "68e36e714155f25dcbcdf328",
+        "text": "RMP 2 and ACP's\n1 & 2 are operative."
+      }
+    ],
+    "correct": [
+      "68e36e714155f25dcbcdf326"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 100,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) You are in managed descent, autopilot engaged and the aircraft is on profile, extending the speed brakes will:",
+    "options": [
+      {
+        "id": "68e36fa64155f25dcbcdf35c",
+        "text": "cause an increase in thrust to maintain the profile"
+      },
+      {
+        "id": "68e36fa64155f25dcbcdf35d",
+        "text": "cause the aircraft to diverge from the profile"
+      },
+      {
+        "id": "68e36fa64155f25dcbcdf35e",
+        "text": "cause the autopilot to disconnect"
+      },
+      {
+        "id": "68e36fa64155f25dcbcdf35f",
+        "text": "increase the rate of descent without increasing the speed"
+      }
+    ],
+    "correct": [
+      "68e36fa64155f25dcbcdf35c"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 101,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) If batteries are the only source of power in flight, how long will battery power be available?",
+    "options": [
+      {
+        "id": "68e36feb4155f25dcbcdf393",
+        "text": "Between 22 and 30 minutes depending on equipment in use."
+      },
+      {
+        "id": "68e36feb4155f25dcbcdf394",
+        "text": "Until the APU is started."
+      },
+      {
+        "id": "68e36feb4155f25dcbcdf395",
+        "text": "Two hours and 30 minutes dependent on equipment in use."
+      },
+      {
+        "id": "68e36feb4155f25dcbcdf396",
+        "text": "45 minutes dependent on equipment in use."
+      }
+    ],
+    "correct": [
+      "68e36feb4155f25dcbcdf393"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 102,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) During the exterior preflight on a warm day, in what position would you expect to find the avionics ventilation system INLET and EXTRACT valves to be in?",
+    "options": [
+      {
+        "id": "68e370324155f25dcbcdf3ca",
+        "text": "Open"
+      },
+      {
+        "id": "68e370324155f25dcbcdf3cb",
+        "text": "Intermediate"
+      },
+      {
+        "id": "68e370324155f25dcbcdf3cc",
+        "text": "Closed"
+      },
+      {
+        "id": "68e370324155f25dcbcdf3cd",
+        "text": "Fire"
+      }
+    ],
+    "correct": [
+      "68e370324155f25dcbcdf3ca"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 103,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) MMO for the A320 is:",
+    "options": [
+      {
+        "id": "68e370624155f25dcbcdf401",
+        "text": "M0.84"
+      },
+      {
+        "id": "68e370624155f25dcbcdf402",
+        "text": "M0.82"
+      },
+      {
+        "id": "68e370624155f25dcbcdf403",
+        "text": "M0.86"
+      },
+      {
+        "id": "68e370624155f25dcbcdf404",
+        "text": "M0.80"
+      }
+    ],
+    "correct": [
+      "68e370624155f25dcbcdf402"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 104,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) When does the REFUELG memo appear?",
+    "options": [
+      {
+        "id": "68e3708c4155f25dcbcdf438",
+        "text": "When the END Light illuminates steady green."
+      },
+      {
+        "id": "68e3708c4155f25dcbcdf439",
+        "text": "When the refuel hose is connected to the coupling."
+      },
+      {
+        "id": "68e3708c4155f25dcbcdf43a",
+        "text": "When the MODE SELECT switch is placed to REFUEL."
+      },
+      {
+        "id": "68e3708c4155f25dcbcdf43b",
+        "text": "When the refuelling control panel door is open."
+      }
+    ],
+    "correct": [
+      "68e3708c4155f25dcbcdf43b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 105,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is a microburst? Small scale intense downdrafts, which on reaching the surface, spread outward in all directions from the center. This causes the presence of both vertical and horizontal windshear that can be extremely hazardous to all types and categories of aircraft. Due to their small size, short duration, and the fact that they can occur over areas without surface precipitation, microbursts are not easily detectable with weather radar.",
+    "options": [
+      {
+        "id": "68e3719b4155f25dcbcdf46f",
+        "text": "True"
+      },
+      {
+        "id": "68e3719b4155f25dcbcdf470",
+        "text": "False"
+      },
+      {
+        "id": "68e3719b4155f25dcbcdf471",
+        "text": "Only when associated with embedded CB"
+      },
+      {
+        "id": "68e3719b4155f25dcbcdf472",
+        "text": "Only when associated with frontal system"
+      }
+    ],
+    "correct": [
+      "68e3719b4155f25dcbcdf46f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 106,
+    "type": "MCQ",
+    "question": "(JEPPESEN) At what point during an ILS approach are you on final?",
+    "options": [
+      {
+        "id": "68e371f04155f25dcbcdf4a6",
+        "text": "At the published glideslope intercept or when ATC directs a lower than published glideslope intercept altitude, it is the resultant actual point of glideslope intercept"
+      },
+      {
+        "id": "68e371f04155f25dcbcdf4a7",
+        "text": "At the Final Approach Fix (FAF)"
+      },
+      {
+        "id": "68e371f04155f25dcbcdf4a8",
+        "text": "At any point when established on the glideslope"
+      },
+      {
+        "id": "68e371f04155f25dcbcdf4a9",
+        "text": "When established on the localiser and glideslope"
+      }
+    ],
+    "correct": [
+      "68e371f04155f25dcbcdf4a6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 107,
+    "type": "MCQ",
+    "question": "(JEPPESEN) How far will you travel in a descent from FL330 at 300kts to 17,000' at 250kts",
+    "options": [
+      {
+        "id": "68e3724e4155f25dcbcdf4dd",
+        "text": "(3 to 1 rule) 33 - 17 = 16,000' x 3 = 48nm + 10nm to slow 50kts = 58nm"
+      },
+      {
+        "id": "68e3724e4155f25dcbcdf4de",
+        "text": "(3 to 1 rule) 33 + 17 = 50,000' x 3 = 150nm + 5nm to slow 50kts = 155nm"
+      },
+      {
+        "id": "68e3724e4155f25dcbcdf4df",
+        "text": "(3 to 1 rule) 33 - 17 = 16,000' x 3 = 48nm + 5nm to slow 50kts = 53nm"
+      },
+      {
+        "id": "68e3724e4155f25dcbcdf4e0",
+        "text": "(3 to 1 rule) 33 - 17 = 16,000' x 3 = 48nm - 5nm to slow 50kts = 43nm"
+      }
+    ],
+    "correct": [
+      "68e3724e4155f25dcbcdf4df"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 108,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is the difference between a solid black triangle and an unfilled triangle?",
+    "options": [
+      {
+        "id": "68e3737a4155f25dcbcdf514",
+        "text": "The solid triangle represents a non-compulsory reporting point in a non-radar environment and the other is compulsory."
+      },
+      {
+        "id": "68e3737a4155f25dcbcdf515",
+        "text": "The solid triangle represents a compulsory reporting point in a non-radar environment and the other is not compulsory."
+      },
+      {
+        "id": "68e3737a4155f25dcbcdf516",
+        "text": "The solid triangle represents a reporting point in a radar environment and the other depicts an intersection"
+      },
+      {
+        "id": "68e3737a4155f25dcbcdf517",
+        "text": "The solid triangle represents an intersection point in a non-radar environment and the other is a compulsory reporting point"
+      }
+    ],
+    "correct": [
+      "68e3737a4155f25dcbcdf515"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 109,
+    "type": "MCQ",
+    "question": "(JEPPESEN) If you conduct a constant Mach climb, what will happen to TAS?",
+    "options": [
+      {
+        "id": "68e373ec4155f25dcbcdf54d",
+        "text": "TAS will increase"
+      },
+      {
+        "id": "68e373ec4155f25dcbcdf54e",
+        "text": "TAS will decrease"
+      },
+      {
+        "id": "68e373ec4155f25dcbcdf54f",
+        "text": "Remain constant as M# increases"
+      },
+      {
+        "id": "68e373ec4155f25dcbcdf550",
+        "text": "Vary at the same rate as the local speed of sound"
+      }
+    ],
+    "correct": [
+      "68e373ec4155f25dcbcdf54e"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 110,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is a displaced threshold? A displaced threshold is a threshold located at a point on the runway other than the designated beginning of the runway. It reduces the length of the runway available for landings. The portion of the runway behind a displaced threshold is available for takeoffs in either direction and landings from the opposite direction.",
+    "options": [
+      {
+        "id": "68e374a94155f25dcbcdf584",
+        "text": "True"
+      },
+      {
+        "id": "68e374a94155f25dcbcdf585",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e374a94155f25dcbcdf584"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 111,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Medical studies have also shown that if not enough time is allowed to eliminate the excess nitrogen stored in the body following scuba diving, altitude decompression sickness can occur.",
+    "options": [
+      {
+        "id": "68e375094155f25dcbcdf5bb",
+        "text": "For this reason, Flight Crew are permitted to undertake a flying duty within 24 hours, after scuba diving, have elapsed."
+      },
+      {
+        "id": "68e375094155f25dcbcdf5bc",
+        "text": "For this reason, Flight Crew are not permitted to undertake a flying duty unless at least 48 hours after scuba diving have elapsed."
+      },
+      {
+        "id": "68e375094155f25dcbcdf5bd",
+        "text": "For this reason, Flight Crew are not permitted to partake in scuba diving."
+      },
+      {
+        "id": "68e375094155f25dcbcdf5be",
+        "text": "For this reason, Flight Crew are not permitted to undertake a flying duty unless at least 24 hours after scuba diving have elapsed."
+      }
+    ],
+    "correct": [
+      "68e375094155f25dcbcdf5be"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 112,
+    "type": "MCQ",
+    "question": "(OMA) What is TRUE when TCAS predicts a TA?",
+    "options": [
+      {
+        "id": "68e375a04155f25dcbcdf5f2",
+        "text": "The TCAS amber message TRAFFIC is displayed on the PFD"
+      },
+      {
+        "id": "68e375a04155f25dcbcdf5f3",
+        "text": "The TCAS TA Traffic symbol is displayed on the ND as a filled red square"
+      },
+      {
+        "id": "68e375a04155f25dcbcdf5f4",
+        "text": "The TCAS TA Traffic Symbol is displayed on the ND as a filled amber diamond"
+      },
+      {
+        "id": "68e375a04155f25dcbcdf5f5",
+        "text": "The TCAS TA Traffic symbol is displayed on the ND as a filled white diamond"
+      }
+    ],
+    "correct": [
+      "68e375a04155f25dcbcdf5f4"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 113,
+    "type": "MCQ",
+    "question": "(OMA) Hand mikes or cockpit speakers may be used during cruise (at or above 15,000ft)",
+    "options": [
+      {
+        "id": "68e375f24155f25dcbcdf629",
+        "text": "True"
+      },
+      {
+        "id": "68e375f24155f25dcbcdf62a",
+        "text": "False"
+      },
+      {
+        "id": "68e375f24155f25dcbcdf62b",
+        "text": "Only if it's a Line Check"
+      }
+    ],
+    "correct": [
+      "68e375f24155f25dcbcdf629"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 114,
+    "type": "MCQ",
+    "question": "(OMA) Boom headsets and boom mikes shall be used:",
+    "options": [
+      {
+        "id": "68e3761f4155f25dcbcdf660",
+        "text": "from engine start to top of climb"
+      },
+      {
+        "id": "68e3761f4155f25dcbcdf661",
+        "text": "from top of descent to parking"
+      },
+      {
+        "id": "68e3761f4155f25dcbcdf662",
+        "text": "when a pilot is the only crew member in the flight deck and whenever it is deemed necessary by the Commander"
+      },
+      {
+        "id": "68e3761f4155f25dcbcdf663",
+        "text": "All of the above"
+      }
+    ],
+    "correct": [
+      "68e3761f4155f25dcbcdf663"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 115,
+    "type": "MCQ",
+    "question": "(OMA) The minimum rest period subsequent to and/or prior to a scheduled flight duty period shall be:",
+    "options": [
+      {
+        "id": "68e376604155f25dcbcdf697",
+        "text": "not less than 12 hours if it includes a local night"
+      },
+      {
+        "id": "68e376604155f25dcbcdf698",
+        "text": "not less than 10 hours if it includes a local night"
+      },
+      {
+        "id": "68e376604155f25dcbcdf699",
+        "text": "if the preceding duty period exceeded 24 hours, the rest period must include\na local night"
+      }
+    ],
+    "correct": [
+      "68e376604155f25dcbcdf698"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 116,
+    "type": "MCQ",
+    "question": "(OMA) Excessive rates of descent should be avoided below ___ft, for the purpose of reducing terrain closure rate.",
+    "options": [
+      {
+        "id": "68e3769f4155f25dcbcdf6ce",
+        "text": "10,000"
+      },
+      {
+        "id": "68e3769f4155f25dcbcdf6cf",
+        "text": "5,000"
+      },
+      {
+        "id": "68e3769f4155f25dcbcdf6d0",
+        "text": "1,000"
+      },
+      {
+        "id": "68e3769f4155f25dcbcdf6d1",
+        "text": "500"
+      }
+    ],
+    "correct": [
+      "68e3769f4155f25dcbcdf6cf"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 117,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) \"Thrust set\" call out during Take-off. What is being checked prior to 80kts for A320/A321 NEO?",
+    "options": [
+      {
+        "id": "68e377544155f25dcbcdf748",
+        "text": "Actual EPR has reached EPR rating limit and EGT."
+      },
+      {
+        "id": "68e377544155f25dcbcdf749",
+        "text": "Thrust levers are in Flex or TOGA detent."
+      },
+      {
+        "id": "68e377544155f25dcbcdf74a",
+        "text": "N1 and N2 parameters are stable."
+      },
+      {
+        "id": "68e377544155f25dcbcdf74b",
+        "text": "Actual N1 has reached the N1 rating limit and EGT."
+      }
+    ],
+    "correct": [
+      "68e377544155f25dcbcdf74b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 118,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) \"Thrust set\" call out during Take-off. What is being checked prior to 80kts for A320 CEO?",
+    "options": [
+      {
+        "id": "68e377544155f25dcbcdf748",
+        "text": "Actual EPR has reached EPR rating limit and EGT."
+      },
+      {
+        "id": "68e377544155f25dcbcdf749",
+        "text": "Thrust levers are in Flex or TOGA detent."
+      },
+      {
+        "id": "68e377544155f25dcbcdf74a",
+        "text": "N1 and N2 parameters are stable."
+      },
+      {
+        "id": "68e377544155f25dcbcdf74b",
+        "text": "Actual N1 has reached the N1 rating limit."
+      }
+    ],
+    "correct": [
+      "68e377544155f25dcbcdf748"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 119,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Immediate actions with speed indications unreliable above THR RED ALT?",
+    "options": [
+      {
+        "id": "68e377e74155f25dcbcdf781",
+        "text": "Set CLB THR: above FL100, set pitch + 5°: below FL100 set pitch + 10°"
+      },
+      {
+        "id": "68e377e74155f25dcbcdf782",
+        "text": "AP off, F/D off, A/THR off, Flaps maintain config, Speedbrakes retract"
+      },
+      {
+        "id": "68e377e74155f25dcbcdf783",
+        "text": "Set TOGA THR: set pitch +5°"
+      },
+      {
+        "id": "68e377e74155f25dcbcdf784",
+        "text": "Maintain present pitch attitude and set CLB THR."
+      }
+    ],
+    "correct": [
+      "68e377e74155f25dcbcdf781"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 120,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) If the Captain SIDE STICK PRIORITY CAPT light illuminates green, this means that:",
+    "options": [
+      {
+        "id": "68e378674155f25dcbcdf7b8",
+        "text": "F/O SIDE STICK is not in a neutral position and has been deactivated. The Captain is flying the aircraft"
+      },
+      {
+        "id": "68e378674155f25dcbcdf7b9",
+        "text": "CAPT SIDE STICK has been deactivated and is being moved by the F/O"
+      },
+      {
+        "id": "68e378674155f25dcbcdf7ba",
+        "text": "CAPT SIDE STICK has been deactivated and F/O is flying the aircraft"
+      },
+      {
+        "id": "68e378674155f25dcbcdf7bb",
+        "text": "All of the above"
+      }
+    ],
+    "correct": [
+      "68e378674155f25dcbcdf7b8"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 121,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Bank protection is limited to:",
+    "options": [
+      {
+        "id": "68e378bc4155f25dcbcdf7ef",
+        "text": "67 deg if high speed protection is active"
+      },
+      {
+        "id": "68e378bc4155f25dcbcdf7f0",
+        "text": "40 deg if High Speed Protection is active or 45 deg if Angle-of-Attack protection is active"
+      },
+      {
+        "id": "68e378bc4155f25dcbcdf7f1",
+        "text": "33 deg if either high-speed protection or angle of attack protection is active"
+      },
+      {
+        "id": "68e378bc4155f25dcbcdf7f2",
+        "text": "None of the above"
+      }
+    ],
+    "correct": [
+      "68e378bc4155f25dcbcdf7f0"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 122,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Cabin oxygen generation is achieved by;",
+    "options": [
+      {
+        "id": "68e3793f4155f25dcbcdf826",
+        "text": "Chemical generators fitted in specific containers above the passenger seats."
+      },
+      {
+        "id": "68e3793f4155f25dcbcdf827",
+        "text": "Both CAB and cockpit oxygen system use the same cylinders."
+      },
+      {
+        "id": "68e3793f4155f25dcbcdf828",
+        "text": "A main chemical generator located in the Right FWD cargo compartment."
+      },
+      {
+        "id": "68e3793f4155f25dcbcdf829",
+        "text": "Individual oxygen bottles in overhead compartments."
+      }
+    ],
+    "correct": [
+      "68e3793f4155f25dcbcdf826"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 123,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) In normal operation, the blue hydraulic system is pressurised by....",
+    "options": [
+      {
+        "id": "68e379794155f25dcbcdf85d",
+        "text": "RAT"
+      },
+      {
+        "id": "68e379794155f25dcbcdf85e",
+        "text": "Engine driven pump 1."
+      },
+      {
+        "id": "68e379794155f25dcbcdf85f",
+        "text": "An electric pump."
+      },
+      {
+        "id": "68e379794155f25dcbcdf860",
+        "text": "APU"
+      }
+    ],
+    "correct": [
+      "68e379794155f25dcbcdf85f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 124,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What does NOPT mean?",
+    "options": [
+      {
+        "id": "68e379e04155f25dcbcdf896",
+        "text": "No procedure turn authorised"
+      },
+      {
+        "id": "68e379e04155f25dcbcdf897",
+        "text": "Need Operational Training"
+      },
+      {
+        "id": "68e379e04155f25dcbcdf898",
+        "text": "No Power Tug"
+      },
+      {
+        "id": "68e379e04155f25dcbcdf899",
+        "text": "No Precision Procedural Training"
+      }
+    ],
+    "correct": [
+      "68e379e04155f25dcbcdf896"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 125,
+    "type": "MCQ",
+    "question": "(JEPPESEN) When will braking action advisories be placed in effect?",
+    "options": [
+      {
+        "id": "68e37a2f4155f25dcbcdf8cd",
+        "text": "When the weather forecasters have received runway braking action reports which include the terms poor"
+      },
+      {
+        "id": "68e37a2f4155f25dcbcdf8ce",
+        "text": "When tower controllers have received runway braking action reports which include the terms poor or nil"
+      },
+      {
+        "id": "68e37a2f4155f25dcbcdf8cf",
+        "text": "When area controllers have received runway braking action reports which include the terms good or nil"
+      },
+      {
+        "id": "68e37a2f4155f25dcbcdf8d0",
+        "text": "When tower controllers have not received any runway braking action reports which do not include the terms poor or nil"
+      }
+    ],
+    "correct": [
+      "68e37a2f4155f25dcbcdf8ce"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 126,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is MOCA? Minimum Obstruction Clearance Altitude. The lowest published\naltitude in effect between radio fixes on VOR airways, off-airway routes, or route segments which meets obstacle clearance requirements for the entire route segment",
+    "options": [
+      {
+        "id": "68e37a8d4155f25dcbcdf904",
+        "text": "True"
+      },
+      {
+        "id": "68e37a8d4155f25dcbcdf905",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e37a8d4155f25dcbcdf904"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 127,
+    "type": "MCQ",
+    "question": "(JEPPESEN) When do we need a takeoff alternate?",
+    "options": [
+      {
+        "id": "68e37ace4155f25dcbcdf93b",
+        "text": "When the takeoff weather is below landing minimums prescribed for the certificate holder"
+      },
+      {
+        "id": "68e37ace4155f25dcbcdf93c",
+        "text": "When the takeoff weather is above landing minimums prescribed for the certificate holder"
+      },
+      {
+        "id": "68e37ace4155f25dcbcdf93d",
+        "text": "When the takeoff weather is below NPA landing minimums prescribed for the certificate holder"
+      },
+      {
+        "id": "68e37ace4155f25dcbcdf93e",
+        "text": "When the takeoff weather is above NPA landing minimums prescribed for the certificate holder"
+      }
+    ],
+    "correct": [
+      "68e37ace4155f25dcbcdf93b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 128,
+    "type": "MCQ",
+    "question": "(JEPPESEN) How far away can a takeoff alternate be?",
+    "options": [
+      {
+        "id": "68e37b264155f25dcbcdf972",
+        "text": "2- Engine aircraft: not more than two hours from the departure airport at normal cruising speed in still air with one engine inoperative"
+      },
+      {
+        "id": "68e37b264155f25dcbcdf973",
+        "text": "2- Engine aircraft: more than one hour from the departure airport at normal cruising speed in still air with one engine inoperative"
+      },
+      {
+        "id": "68e37b264155f25dcbcdf974",
+        "text": "2- Engine aircraft: not more than one hour from the departure airport at normal cruising speed in still air with both engines inoperative"
+      },
+      {
+        "id": "68e37b264155f25dcbcdf975",
+        "text": "2- Engine aircraft: not more than one hour from the departure airport at normal cruising speed in still air with one engine inoperative"
+      }
+    ],
+    "correct": [
+      "68e37b264155f25dcbcdf975"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 129,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is VA?",
+    "options": [
+      {
+        "id": "68e37cbe4155f25dcbcdf9a9",
+        "text": "Minimum ground control speed"
+      },
+      {
+        "id": "68e37cbe4155f25dcbcdf9aa",
+        "text": "Stall speed"
+      },
+      {
+        "id": "68e37cbe4155f25dcbcdf9ab",
+        "text": "Minimum control speed in the air"
+      },
+      {
+        "id": "68e37cbe4155f25dcbcdf9ac",
+        "text": "Design manoeuvring speed"
+      }
+    ],
+    "correct": [
+      "68e37cbe4155f25dcbcdf9ac"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 130,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What does the designation (H) next to the VOR indicate?",
+    "options": [
+      {
+        "id": "68e37d1e0ce7ef49f45315ce",
+        "text": "VOR has limited Hours of operation"
+      },
+      {
+        "id": "68e37d1e0ce7ef49f45315cf",
+        "text": "High altitude designated VOR"
+      },
+      {
+        "id": "68e37d1e0ce7ef49f45315d0",
+        "text": "VOR for Helicopter use only"
+      },
+      {
+        "id": "68e37d1e0ce7ef49f45315d1",
+        "text": "VOR co-located with a hospital"
+      }
+    ],
+    "correct": [
+      "68e37d1e0ce7ef49f45315cf"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 131,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What are the three stages of a thunderstorm?",
+    "options": [
+      {
+        "id": "68e37d4f0ce7ef49f4531605",
+        "text": "Cumulus"
+      },
+      {
+        "id": "68e37d4f0ce7ef49f4531606",
+        "text": "Mature"
+      },
+      {
+        "id": "68e37d4f0ce7ef49f4531607",
+        "text": "Dissipating"
+      },
+      {
+        "id": "68e37d4f0ce7ef49f4531608",
+        "text": "All of the above"
+      }
+    ],
+    "correct": [
+      "68e37d4f0ce7ef49f4531608"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 132,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is QFE?",
+    "options": [
+      {
+        "id": "68e37d790ce7ef49f453163c",
+        "text": "Height indicated when flying in ISA conditions"
+      },
+      {
+        "id": "68e37d790ce7ef49f453163d",
+        "text": "Height above airport based on local station pressure"
+      },
+      {
+        "id": "68e37d790ce7ef49f453163e",
+        "text": "Height above threshold on local QNH"
+      },
+      {
+        "id": "68e37d790ce7ef49f453163f",
+        "text": "Height above airport based on 1013 HPA"
+      }
+    ],
+    "correct": [
+      "68e37d790ce7ef49f453163d"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 133,
+    "type": "MCQ",
+    "question": "(OMA) The \"Special Load Notification to Captain\" (NOTOC), applicable for dangerous goods or special loads will be presented to the Commander 30 minutes prior to ETD at the latest.",
+    "options": [
+      {
+        "id": "68e37db10ce7ef49f4531673",
+        "text": "is not required"
+      },
+      {
+        "id": "68e37db10ce7ef49f4531674",
+        "text": "is only required when DG is carried"
+      },
+      {
+        "id": "68e37db10ce7ef49f4531675",
+        "text": "The NOTOC does not inform the Captain of dangerous goods on board, the quantity, hazards and storage locations"
+      },
+      {
+        "id": "68e37db10ce7ef49f4531676",
+        "text": "The NOTOC informs the Captain of dangerous goods on board, the quantity, hazards and storage locations."
+      }
+    ],
+    "correct": [
+      "68e37db10ce7ef49f4531676"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 134,
+    "type": "MCQ",
+    "question": "(OMA) A flight control system is Fail-Passive, i.e. CAT 3 SINGLE or LAND 2 (where appropriate for each aircraft type);",
+    "options": [
+      {
+        "id": "68e37e0e0ce7ef49f45316aa",
+        "text": "it in the event of a failure, the autoland system is no longer operational."
+      },
+      {
+        "id": "68e37e0e0ce7ef49f45316ab",
+        "text": "There is no significant out of trim condition or deviation of flight path or attitude but the landing cannot be completed automatically."
+      },
+      {
+        "id": "68e37e0e0ce7ef49f45316ac",
+        "text": "Neither 1 or 2"
+      },
+      {
+        "id": "68e37e0e0ce7ef49f45316ad",
+        "text": "Both 1 and 2"
+      }
+    ],
+    "correct": [
+      "68e37e0e0ce7ef49f45316ad"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 135,
+    "type": "MCQ",
+    "question": "(OMA) A pilot taking over the controls shall state \"I Have Control\", and the pilot handing over the controls shall respond, \"You Have Control\". This procedure must be strictly adhered to, particularly during critical phases of flight, i.e. take-off and landing.",
+    "options": [
+      {
+        "id": "68e37e780ce7ef49f45316e1",
+        "text": "True"
+      },
+      {
+        "id": "68e37e780ce7ef49f45316e2",
+        "text": "False"
+      },
+      {
+        "id": "68e37e780ce7ef49f45316e3",
+        "text": "Depends who is flying"
+      }
+    ],
+    "correct": [
+      "68e37e780ce7ef49f45316e1"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 136,
+    "type": "MCQ",
+    "question": "(OMA) The Captain of the aircraft, provided he is suitably qualified and the aircraft is not located at its main operational base, has the right to defer an entry in the Defect column of the Technical Log. Is this deferral authority of a Captain also applicable to an EDTO flight?",
+    "options": [
+      {
+        "id": "68e3802b0ce7ef49f4531718",
+        "text": "Yes"
+      },
+      {
+        "id": "68e3802b0ce7ef49f4531719",
+        "text": "No"
+      },
+      {
+        "id": "68e3802b0ce7ef49f453171a",
+        "text": "With DM approval"
+      },
+      {
+        "id": "68e3802b0ce7ef49f453171b",
+        "text": "Only if no MEL is applicable"
+      }
+    ],
+    "correct": [
+      "68e3802b0ce7ef49f4531719"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 137,
+    "type": "MCQ",
+    "question": "(OMA) Crosswind Landing Limits for a First Officer in Scoot is?",
+    "options": [
+      {
+        "id": "68e380700ce7ef49f453174f",
+        "text": "Same as Captain 38kts"
+      },
+      {
+        "id": "68e380700ce7ef49f4531750",
+        "text": "15kts Gusting 25kts"
+      },
+      {
+        "id": "68e380700ce7ef49f4531751",
+        "text": "15kts"
+      },
+      {
+        "id": "68e380700ce7ef49f4531752",
+        "text": "20kts"
+      }
+    ],
+    "correct": [
+      "68e380700ce7ef49f4531751"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 138,
+    "type": "MCQ",
+    "question": "(Jeppesen) What concerns you about light winds and a 3 degrees dewpoint spread?",
+    "options": [
+      {
+        "id": "68e380b00ce7ef49f4531786",
+        "text": "High potential for fog"
+      },
+      {
+        "id": "68e380b00ce7ef49f4531787",
+        "text": "High potential for rain"
+      },
+      {
+        "id": "68e380b00ce7ef49f4531788",
+        "text": "High potential for a temperature inversion"
+      },
+      {
+        "id": "68e380b00ce7ef49f4531789",
+        "text": "High potential for icing conditions"
+      }
+    ],
+    "correct": [
+      "68e380b00ce7ef49f4531786"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 139,
+    "type": "MCQ",
+    "question": "(Jeppesen) How can you tell if there is a MEA change at a fix?",
+    "options": [
+      {
+        "id": "68e3814f0ce7ef49f45317bd",
+        "text": "---| Q |---"
+      },
+      {
+        "id": "68e3814f0ce7ef49f45317be",
+        "text": "---| ALT |---"
+      },
+      {
+        "id": "68e3814f0ce7ef49f45317bf",
+        "text": "---| MEA |---"
+      },
+      {
+        "id": "68e3814f0ce7ef49f45317c0",
+        "text": "---| FIX |---"
+      }
+    ],
+    "correct": [
+      "68e3814f0ce7ef49f45317c0"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 140,
+    "type": "MCQ",
+    "question": "(OMA) WRT All Weather Operations, the take-off minima for the respective aircraft type are;",
+    "options": [
+      {
+        "id": "68e381e10ce7ef49f45317f4",
+        "text": "A320 = 100m / B787 = 300m"
+      },
+      {
+        "id": "68e381e10ce7ef49f45317f5",
+        "text": "A320 = 200m / B787 = 200m"
+      },
+      {
+        "id": "68e381e10ce7ef49f45317f6",
+        "text": "A320 = 200m / B787 = 150m"
+      },
+      {
+        "id": "68e381e10ce7ef49f45317f7",
+        "text": "A320 = 400m / B787 = 400m"
+      }
+    ],
+    "correct": [
+      "68e381e10ce7ef49f45317f6"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 141,
+    "type": "MCQ",
+    "question": "(OMA) When shall two destination alternate aerodromes be selected?",
+    "options": [
+      {
+        "id": "68e382fe0ce7ef49f453182b",
+        "text": "Meteorological conditions for the destination aerodrome for the relevant 1-hour period is below the applicable landing minima or meteorological information for the destination aerodrome is not available."
+      },
+      {
+        "id": "68e382fe0ce7ef49f453182c",
+        "text": "Meteorological conditions for the destination aerodrome for the relevant 2-hour period is below the applicable landing minima or meteorological information for the destination aerodrome is not available."
+      },
+      {
+        "id": "68e382fe0ce7ef49f453182d",
+        "text": "Meteorological conditions for the destination aerodrome for the relevant 2-hour period is above the applicable landing minima or meteorological information for the destination aerodrome is not available."
+      },
+      {
+        "id": "68e382fe0ce7ef49f453182e",
+        "text": "Meteorological conditions for the destination aerodrome for the relevant 2-hour period is below the applicable takeoff minima."
+      }
+    ],
+    "correct": [
+      "68e382fe0ce7ef49f453182c"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 142,
+    "type": "MCQ",
+    "question": "(OMA) Operating procedures and instructions are contained in the Company manuals, the descending order of priority is:",
+    "options": [
+      {
+        "id": "68e383c10ce7ef49f4531862",
+        "text": "FSI, MEL, INTAM, OMA Vol A, FCOM, SEPM, FCTM, and FCAM"
+      },
+      {
+        "id": "68e383c10ce7ef49f4531863",
+        "text": "MEL, OMA Vol A, INTAM, FSI, FCOM, SEPM, FCTM, and FCAM"
+      },
+      {
+        "id": "68e383c10ce7ef49f4531864",
+        "text": "OMA Vol A, FCOM, INTAM, FSI, MEL, SEPM, FCTM, and FCAM"
+      },
+      {
+        "id": "68e383c10ce7ef49f4531865",
+        "text": "INTAM, FSI, MEL, OMA VOI A, FCOM, SEPM, FCTM, and FCAM"
+      }
+    ],
+    "correct": [
+      "68e383c10ce7ef49f4531865"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 143,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) After Take-Off, when does the A/THR become ACTIVE?",
+    "options": [
+      {
+        "id": "68e3844c0ce7ef49f4531899",
+        "text": "1500 feet R.A."
+      },
+      {
+        "id": "68e3844c0ce7ef49f453189a",
+        "text": "Acceleration Altitude."
+      },
+      {
+        "id": "68e3844c0ce7ef49f453189b",
+        "text": "1500 feet above airfield elevation."
+      },
+      {
+        "id": "68e3844c0ce7ef49f453189c",
+        "text": "When both thrust levers are placed be tween the climb and idle detents (2 engines operative), or 1 thrust lever is placed between the MCT and idle detent (1 engine operative)"
+      }
+    ],
+    "correct": [
+      "68e3844c0ce7ef49f453189c"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 144,
+    "type": "BLANK",
+    "question": "(JEPPESEN) What is MAA?",
+    "options": [
+      {
+        "id": "68e384c60ce7ef49f45318c4",
+        "text": "Maximum Authorised Altitude"
+      }
+    ],
+    "correct": [
+      "68e384c60ce7ef49f45318c4"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 145,
+    "type": "BLANK",
+    "question": "(JEPPESEN) What is MRA?",
+    "options": [
+      {
+        "id": "68e3855b0ce7ef49f45318fb",
+        "text": "Minimum Reception Altitude"
+      }
+    ],
+    "correct": [
+      "68e3855b0ce7ef49f45318fb"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 146,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What constitutes a ceiling?",
+    "options": [
+      {
+        "id": "68e385920ce7ef49f4531926",
+        "text": "Any broken, overcast or obscuration not classified as thin or partial."
+      },
+      {
+        "id": "68e385920ce7ef49f4531927",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e385920ce7ef49f4531926"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 147,
+    "type": "MSQ",
+    "question": "(JEPPESEN) What are the three types of Hydroplaning",
+    "options": [
+      {
+        "id": "68e385c30ce7ef49f453195d",
+        "text": "Dynamic"
+      },
+      {
+        "id": "68e385c30ce7ef49f453195e",
+        "text": "Reverted Rubber"
+      },
+      {
+        "id": "68e385c30ce7ef49f453195f",
+        "text": "Viscous"
+      }
+    ],
+    "correct": [
+      "68e385c30ce7ef49f453195d",
+      "68e385c30ce7ef49f453195e",
+      "68e385c30ce7ef49f453195f"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 148,
+    "type": "MCQ",
+    "question": "(JEPPESEN) When do you switch NAVAIDs on an airway?",
+    "options": [
+      {
+        "id": "68e3860a0ce7ef49f45319af",
+        "text": "At the designated change over point or halfway if none is depicted."
+      },
+      {
+        "id": "68e3860a0ce7ef49f45319b0",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e3860a0ce7ef49f45319af"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 149,
+    "type": "MSQ",
+    "question": "(JEPPESEN) What does a flashing white Air Traffic Control Tower Light Gun Signal mean?",
+    "options": [
+      {
+        "id": "68e3862e0ce7ef49f45319e6",
+        "text": "When on the ground, return to starting point on the airport."
+      },
+      {
+        "id": "68e3862e0ce7ef49f45319e7",
+        "text": "When inflight, it is not applicable."
+      }
+    ],
+    "correct": [
+      "68e3862e0ce7ef49f45319e6",
+      "68e3862e0ce7ef49f45319e7"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 150,
+    "type": "BLANK",
+    "question": "(JEPPESEN) What does VASI stand for?",
+    "options": [
+      {
+        "id": "68e3865f0ce7ef49f4531a2c",
+        "text": "Visual Approach Slope Indicator"
+      }
+    ],
+    "correct": [
+      "68e3865f0ce7ef49f4531a2c"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 151,
+    "type": "BLANK",
+    "question": "(JEPPESEN) What does PAPI stand for?",
+    "options": [
+      {
+        "id": "68e386910ce7ef49f4531a4b",
+        "text": "Precision Approach Path Indicator"
+      }
+    ],
+    "correct": [
+      "68e386910ce7ef49f4531a4b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 152,
+    "type": "MSQ",
+    "question": "(JEPPESEN) Describe taxiway lighting.",
+    "options": [
+      {
+        "id": "68e386be0ce7ef49f4531a76",
+        "text": "Taxiway edge lights are blue"
+      },
+      {
+        "id": "68e386be0ce7ef49f4531a77",
+        "text": "Taxiway centerlines will be green if installed"
+      }
+    ],
+    "correct": [
+      "68e386be0ce7ef49f4531a76",
+      "68e386be0ce7ef49f4531a77"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 153,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What are the critical phases of flight?",
+    "options": [
+      {
+        "id": "68e386f50ce7ef49f4531ac8",
+        "text": "Taxi, takeoff, landing and all other flight operations other than cruise flight conducted below 10,0\n00'"
+      },
+      {
+        "id": "68e386f50ce7ef49f4531ac9",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e386f50ce7ef49f4531ac8"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 154,
+    "type": "MSQ",
+    "question": "(JEPPESEN) What calls are required entering and exiting holding?",
+    "options": [
+      {
+        "id": "68e387320ce7ef49f4531aff",
+        "text": "Report the time and altitude upon entering holding"
+      },
+      {
+        "id": "68e387320ce7ef49f4531b00",
+        "text": "Report leaving holding"
+      }
+    ],
+    "correct": [
+      "68e387320ce7ef49f4531aff",
+      "68e387320ce7ef49f4531b00"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 155,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What does AO2 mean in the remarks section of a METAR?",
+    "options": [
+      {
+        "id": "68e3876b0ce7ef49f4531b51",
+        "text": "Automated station with precipitation discriminator"
+      },
+      {
+        "id": "68e3876b0ce7ef49f4531b52",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e3876b0ce7ef49f4531b51"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 156,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What are the approach categories?",
+    "options": [
+      {
+        "id": "68e387cc0ce7ef49f4531b89",
+        "text": "Cat C: 141kts-160kts/ Cat D: 161ks-185kts"
+      },
+      {
+        "id": "68e388040ce7ef49f4531b9f",
+        "text": "Cat C: 110kts-140kts /Cat D: 121kts-165kts"
+      },
+      {
+        "id": "68e389360ce7ef49f4531ccf",
+        "text": "Cat C: 141kts-165kts/ Cat D: 121kts-140kts"
+      },
+      {
+        "id": "68e389360ce7ef49f4531cd0",
+        "text": "Cat C: 121kts-140kts / Cat D: 141kts-165kts"
+      }
+    ],
+    "correct": [
+      "68e389360ce7ef49f4531cd0"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 157,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is density altitude?",
+    "options": [
+      {
+        "id": "68e388310ce7ef49f4531bdb",
+        "text": "It is pressure altitude corrected for deviations from standard day temperature"
+      },
+      {
+        "id": "68e388310ce7ef49f4531bdc",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e388310ce7ef49f4531bdb"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 158,
+    "type": "MSQ",
+    "question": "(JEPPESEN) What is HIWAS?",
+    "options": [
+      {
+        "id": "68e3885c0ce7ef49f4531c12",
+        "text": "HIWAS (Hazardous Inflight Weather Advisory Service)"
+      },
+      {
+        "id": "68e3885c0ce7ef49f4531c13",
+        "text": "Broadcasts SIGMETs, AIRMETs, and PIREPs continuously over VOR frequencies."
+      }
+    ],
+    "correct": [
+      "68e3885c0ce7ef49f4531c12",
+      "68e3885c0ce7ef49f4531c13"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 159,
+    "type": "MCQ",
+    "question": "(JEPPESEN) When turning from a tailwind to a headwind, what will happen to your lAS?",
+    "options": [
+      {
+        "id": "68e388ac0ce7ef49f4531c64",
+        "text": "Nothing, only the groundspeed changes."
+      },
+      {
+        "id": "68e388ac0ce7ef49f4531c65",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e388ac0ce7ef49f4531c64"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 160,
+    "type": "MCQ",
+    "question": "(JEPPESEN) What is QNE?",
+    "options": [
+      {
+        "id": "68e388c40ce7ef49f4531c9b",
+        "text": "The barometric pressure used for the standard altimeter setting: 29.92inHg or 1013.2 millibars"
+      },
+      {
+        "id": "68e388c40ce7ef49f4531c9c",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e388c40ce7ef49f4531c9b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 161,
+    "type": "MCQ",
+    "question": "(JEPPESEN) How can you tell what the MSA is based or centered on?",
+    "options": [
+      {
+        "id": "68e389c50ce7ef49f4531cf1",
+        "text": "It is based on the airfield reference point"
+      },
+      {
+        "id": "68e389c50ce7ef49f4531cf2",
+        "text": "It will say so next to the MSA circle on the approach plate."
+      },
+      {
+        "id": "68e389c50ce7ef49f4531cf3",
+        "text": "It is based on the closest VOR"
+      },
+      {
+        "id": "68e389c50ce7ef49f4531cf4",
+        "text": "It is centered on the closest airway"
+      }
+    ],
+    "correct": [
+      "68e389c50ce7ef49f4531cf2"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 162,
+    "type": "MCQ",
+    "question": "(OMA) When can we descend below the MSA?",
+    "options": [
+      {
+        "id": "68e38a670ce7ef49f4531d28",
+        "text": "When established on a published instrument procedure"
+      },
+      {
+        "id": "68e38a670ce7ef49f4531d29",
+        "text": "Under radar control"
+      },
+      {
+        "id": "68e38a670ce7ef49f4531d2a",
+        "text": "Visual with terrain"
+      },
+      {
+        "id": "68e38a670ce7ef49f4531d2b",
+        "text": "All of the above"
+      }
+    ],
+    "correct": [
+      "68e38a670ce7ef49f4531d2b"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 163,
+    "type": "MCQ",
+    "question": "(OMA) Scoot Safety Culture:",
+    "options": [
+      {
+        "id": "68e38a960ce7ef49f4531d5f",
+        "text": "Is a non-punitive working culture and requires non- mandatory incidences to be reported to the chief pilot."
+      },
+      {
+        "id": "68e38a960ce7ef49f4531d60",
+        "text": "Is a non-punitive working culture and relies on FDAP only to monitor for limits."
+      },
+      {
+        "id": "68e38a960ce7ef49f4531d61",
+        "text": "Is a non-punitive working culture and requires crew to report ANY safety, security and CRM irregularities to the safety department via the AQD."
+      },
+      {
+        "id": "68e38a960ce7ef49f4531d62",
+        "text": "Is a non-punitive working culture and requires only mandatory incidences to be reported via the AQD."
+      }
+    ],
+    "correct": [
+      "68e38a960ce7ef49f4531d61"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 164,
+    "type": "MCQ",
+    "question": "(OMA) WRT dangerous goods, some substances, as presented for transport, are liable to explode, dangerously react, produce a flame or emit toxic gases:",
+    "options": [
+      {
+        "id": "68e38ae00ce7ef49f4531d96",
+        "text": "It is the Captains decision if it may be carried"
+      },
+      {
+        "id": "68e38ae00ce7ef49f4531d97",
+        "text": "May not be carried on board Scoot aircraft"
+      },
+      {
+        "id": "68e38ae00ce7ef49f4531d98",
+        "text": "May be carried on board Scoot aircraft"
+      },
+      {
+        "id": "68e38ae00ce7ef49f4531d99",
+        "text": "It is the Shippers decision if it may be carried"
+      }
+    ],
+    "correct": [
+      "68e38ae00ce7ef49f4531d97"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 165,
+    "type": "MCQ",
+    "question": "(OMA) May a flight be dispatched to a destination where no instrument approach procedures are available for the approach?",
+    "options": [
+      {
+        "id": "68e38b0d0ce7ef49f4531dcd",
+        "text": "Yes"
+      },
+      {
+        "id": "68e38b0d0ce7ef49f4531dce",
+        "text": "No"
+      },
+      {
+        "id": "68e38b0d0ce7ef49f4531dcf",
+        "text": "Only under exceptional circumstances and with CAAS approval"
+      },
+      {
+        "id": "68e38b0d0ce7ef49f4531dd0",
+        "text": "Only under exceptional circumstances and with DM approval"
+      }
+    ],
+    "correct": [
+      "68e38b0d0ce7ef49f4531dcf"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 166,
+    "type": "MCQ",
+    "question": "(OMA) A take-off alternate shall be located;",
+    "options": [
+      {
+        "id": "68e38b73f1e5e42264814995",
+        "text": "45 minutes flight time at all engine operative cruising speed, calculated in ISA and still air conditions using the actual take-off mass, from the aerodrome of departure"
+      },
+      {
+        "id": "68e38b73f1e5e42264814996",
+        "text": "one hour flight time at all engine operative cruising speed, calculated in ISA and still air conditions using the actual take-off mass, from the aerodrome of departure"
+      },
+      {
+        "id": "68e38b73f1e5e42264814997",
+        "text": "one hour flight time at one engine inoperative cruising speed, calculated in ISA and still air conditions using the actual take-off mass, from the aerodrome of departure"
+      },
+      {
+        "id": "68e38b73f1e5e42264814998",
+        "text": "30 minutes flight time at one engine inoperative cruising speed, calculated in ISA and still air conditions using the actual take-off mass, from the aerodrome of departure."
+      }
+    ],
+    "correct": [
+      "68e38b73f1e5e42264814997"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 167,
+    "type": "MCQ",
+    "question": "(OMA) A suitable airport for ETOPS dispatch purposes is an airport confirmed to be adequate and that satisfies:",
+    "options": [
+      {
+        "id": "68e38bf8f1e5e422648149cc",
+        "text": "Dispatch weather minima in terms of visibility."
+      },
+      {
+        "id": "68e38bf8f1e5e422648149cd",
+        "text": "The ETOPS dispatch weather minima (ceiling and visibility within the required validity period)."
+      },
+      {
+        "id": "68e38bf8f1e5e422648149ce",
+        "text": "2 available instrument approach procedures."
+      },
+      {
+        "id": "68e38bf8f1e5e422648149cf",
+        "text": "The distance requirement (60 minutes at 1 engine inop speed)"
+      }
+    ],
+    "correct": [
+      "68e38bf8f1e5e422648149cd"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 168,
+    "type": "MCQ",
+    "question": "(JEPPESEN) Where is the FAF for a LOC approach?",
+    "options": [
+      {
+        "id": "68e38c33f1e5e42264814a03",
+        "text": "The FAF is when you are established on the LOC and 1000 feet AAL"
+      },
+      {
+        "id": "68e38c33f1e5e42264814a04",
+        "text": "There is no FAF for a LOC approach"
+      },
+      {
+        "id": "68e38c33f1e5e42264814a05",
+        "text": "The FAF is a Maltese cross symbol on the approach plate"
+      },
+      {
+        "id": "68e38c33f1e5e42264814a06",
+        "text": "The FAF is when fully stabilised on the approach"
+      }
+    ],
+    "correct": [
+      "68e38c33f1e5e42264814a05"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 169,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) BKK, how do you know GND AIRCOND disconnected?",
+    "options": [
+      {
+        "id": "68e38c96f1e5e42264814a3a",
+        "text": "Overhead Panel. Pack 1 & 2 fault light disappears."
+      },
+      {
+        "id": "68e38c96f1e5e42264814a3b",
+        "text": "Confirm with the engineer."
+      },
+      {
+        "id": "68e38c96f1e5e42264814a3c",
+        "text": "ECAM BLEED page. Ensure Ext HP Air GND WHITE TRIANGLE connection indication is NOT present."
+      },
+      {
+        "id": "68e38c96f1e5e42264814a3d",
+        "text": "ECAM COND page. Monitoring the trim air valves rising and temperature."
+      }
+    ],
+    "correct": [
+      "68e38c96f1e5e42264814a3d"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 170,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) Normal breaking, NWS and ALT/PARK Brake are on which hydraulic systems?",
+    "options": [
+      {
+        "id": "68e38d53f1e5e42264814a71",
+        "text": "ALT/PRK BRK (Green) Norm Brakes (Green), NWS Yellow)."
+      },
+      {
+        "id": "68e38d53f1e5e42264814a72",
+        "text": "Norm Brakes (green), ALT/PRK BRK (Yellow), NWS (Yellow)."
+      },
+      {
+        "id": "68e38d53f1e5e42264814a73",
+        "text": "Norm Brakes (Green), ALT/PRK BRK (Blue), NWS (Yellow)."
+      },
+      {
+        "id": "68e38d53f1e5e42264814a74",
+        "text": "NWS (Green), Norm Brakes (Yellow), ALT/PRK BRK (Yellow)."
+      }
+    ],
+    "correct": [
+      "68e38d53f1e5e42264814a72"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 171,
+    "type": "MCQ",
+    "question": "(AIRCRAFT SPECIFIC) For visual approaches what is the time formula determine base turn from abeam the runway threshold?",
+    "options": [
+      {
+        "id": "68e38d95f1e5e42264814aa8",
+        "text": "35 / 100 ft AAL +/-1s/1 kt of headwind / tailwind"
+      },
+      {
+        "id": "68e38d95f1e5e42264814aa9",
+        "text": "1500 ft AAL and +/-3s/1 kt of headwind / tailwind."
+      },
+      {
+        "id": "68e38d95f1e5e42264814aaa",
+        "text": "Varies only depending on Circling altitude. Disregard wind"
+      },
+      {
+        "id": "68e38d95f1e5e42264814aab",
+        "text": "Always 1500 ft AAL. No correction is applied."
+      }
+    ],
+    "correct": [
+      "68e38d95f1e5e42264814aa8"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 172,
+    "type": "MCQ",
+    "question": "(FEEDBACK) Please send you feedback in the form of screenshots to update this bank.",
+    "options": [
+      {
+        "id": "68e38e69f1e5e42264814aed",
+        "text": "iwan4bar@gmail.com"
+      },
+      {
+        "id": "68e38e69f1e5e42264814aee",
+        "text": "False"
+      }
+    ],
+    "correct": [
+      "68e38e69f1e5e42264814aed"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 173,
+    "type": "MCQ",
+    "question": "PTU operates automatically under what pressure difference between Green and Yellow Hydraulics?",
+    "options": [
+      {
+        "id": "69eb4ca5a30ecc0d2eb00467",
+        "text": "200 PSI"
+      },
+      {
+        "id": "69eb4ca5a30ecc0d2eb00468",
+        "text": "300 PSI"
+      },
+      {
+        "id": "69eb4ca5a30ecc0d2eb00469",
+        "text": "500 PSI"
+      },
+      {
+        "id": "69eb4ca5a30ecc0d2eb0046a",
+        "text": "800 PSI"
+      }
+    ],
+    "correct": [
+      "69eb4ca5a30ecc0d2eb00469"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 174,
+    "type": "MCQ",
+    "question": "Name the two types of circuit breakers",
+    "options": [
+      {
+        "id": "69eb4ce2a30ecc0d2eb00544",
+        "text": "Green (un-monitored), Black (monitored)"
+      },
+      {
+        "id": "69eb4ce2a30ecc0d2eb00545",
+        "text": "Green (monitored), Black (un-monitored)"
+      },
+      {
+        "id": "69eb4ce2a30ecc0d2eb00546",
+        "text": "Green (un-monitored), Red (monitored)"
+      },
+      {
+        "id": "69eb4ce2a30ecc0d2eb00547",
+        "text": "Black (monitored), Red (un-monitored)"
+      }
+    ],
+    "correct": [
+      "69eb4ce2a30ecc0d2eb00545"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 175,
+    "type": "MCQ",
+    "question": "What is the maximum altitude for Flap extension",
+    "options": [
+      {
+        "id": "69eb4d23a30ecc0d2eb00622",
+        "text": "15,000ft"
+      },
+      {
+        "id": "69eb4d23a30ecc0d2eb00623",
+        "text": "20,000ft"
+      },
+      {
+        "id": "69eb4d23a30ecc0d2eb00624",
+        "text": "10,000ft"
+      },
+      {
+        "id": "69eb4d23a30ecc0d2eb00625",
+        "text": "25,000ft"
+      }
+    ],
+    "correct": [
+      "69eb4d23a30ecc0d2eb00623"
+    ],
+    "explain": ""
+  },
+  {
+    "idx": 176,
+    "type": "MCQ",
+    "question": "TCAS reaction time for \"increase climb/descend\"",
+    "options": [
+      {
+        "id": "69eb4d54a30ecc0d2eb00701",
+        "text": "2 seconds"
+      },
+      {
+        "id": "69eb4d54a30ecc0d2eb00702",
+        "text": "5 seconds"
+      },
+      {
+        "id": "69eb4d54a30ecc0d2eb00703",
+        "text": "2.5 seconds"
+      },
+      {
+        "id": "69eb4d54a30ecc0d2eb00704",
+        "text": "3 seconds"
+      }
+    ],
+    "correct": [
+      "69eb4d54a30ecc0d2eb00703"
+    ],
+    "explain": ""
+  }
+]
